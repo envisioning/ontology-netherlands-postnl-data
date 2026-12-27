@@ -8099,101 +8099,124 @@
         }
       ]
     },
-    "tech:geopolitical-risk-modeling-and-scenario-planning-7204a39e-2dda-496a-b04d-1ea9ba29e12a": {
-      "level": 8,
-      "explainer": "geopolitical-risk-modeling-and-scenario-planning",
+    "tech:data-governance-for-defense-ai-5aab9a9f-1d8f-4177-ad65-1f604dd40781": {
+      "level": 3,
+      "explainer": "data-governance-for-defense-ai",
       "explainer_text": {
-        "headline": "AI runs simulated shocks through a supply network to expose weak dependencies before they break.",
-        "caption": "An organization can line up another source or position inventory ahead of a disruption, instead of reacting after it."
+        "headline": "Defense training data passes through redaction, bias checks and access controls with its origin on record.",
+        "caption": "The training set keeps a chain of custody, which supports accountability for the military AI built on it."
       },
       "description": [
-        "AI systems continuously monitor global geopolitical signals, including sanctions, conflicts, and trade policy shifts, to predict and mitigate supply chain disruptions. These platforms integrate diverse data streams like news feeds, satellite imagery, and regulatory filings, using machine learning and natural language processing to detect early warning signs. The core challenge addressed is the vulnerability of modern supply chains to sudden geopolitical shocks, which traditional reactive approaches fail to manage effectively.",
-        "These systems enable organizations to run thousands of simulations mapping potential disruption scenarios against their specific supply networks. This allows for proactive identification of vulnerable dependencies, development of alternative sourcing strategies, and strategic inventory positioning. Early adopters include multinational corporations and defense contractors, with growing interest in sectors like electronics, automotive, and pharmaceuticals where geopolitical exposure is high.",
-        "While adoption is increasing among large organizations with complex global operations, the technology is still maturing. Its application is becoming essential infrastructure for supply chain management, enabling greater agility in navigating an unpredictable geopolitical landscape. Further standardization and broader integration across industries will be key to its widespread impact."
+        "Defense artificial intelligence systems require robust data governance to ensure training data adheres to legal, ethical, and security standards. This involves frameworks and technical pipelines for lawful, representative, and secure datasets, crucial for operational success and international law compliance. Unlike commercial AI, defense applications must manage classified information, coalition data-sharing agreements, and international humanitarian law. Technical mechanisms include automated redaction, provenance tracking, and bias detection calibrated for military contexts.",
+        "The sector's unique challenges, such as life-or-death scenarios where bias can have severe consequences, necessitate these governance systems. Traditional commercial approaches are insufficient due to classified intelligence and adversarial data. Governance addresses this through clear chains of custody, multi-tiered access controls, and standardized curation protocols. It also enables interoperability among allies by establishing common standards for data formatting and labeling, while maintaining sovereign control.",
+        "Current implementations are largely within classified programs, with growing adoption across NATO allies. Early integration is seen in intelligence analysis and autonomous navigation systems, particularly for target recognition. Research indicates a trend towards more sophisticated, context-aware architectures, shaping the future development and accountability of military AI."
       ],
       "history": [
         {
-          "level": 8,
-          "reached_on": "2019-04-17",
-          "event": "Interos wins a supply chain risk management contract from the F-35 Joint Program Office. Its AI SaaS platform maps real-time geopolitical and regional-conflict events onto the program's multi-tier supplier network.",
-          "confidence": "medium",
+          "level": 1,
+          "reached_on": "2020-02-24",
+          "event": "US DoD adopted five AI ethical principles. The Traceable principle requires transparent and auditable methodologies, data sources and design procedures for defense AI.",
+          "confidence": "low",
           "source": {
-            "url": "https://prnewswire.com/news-releases/interos-wins-supply-chain-risk-management-contract-for-f-35-fighter-jet-program-300833573.html",
-            "title": "Interos wins supply chain risk management contract for F-35 fighter jet program"
+            "url": "https://www.army.mil/article/233690/dod_adopts_5_principles_of_artificial_intelligence_ethics",
+            "title": "DOD adopts 5 principles of artificial intelligence ethics"
           }
-        }
-      ]
-    },
-    "tech:quantum-computing-for-industrial-optimization-2b01bf51-8d23-4c87-bd00-32911782c66d": {
-      "level": 8,
-      "explainer": "quantum-computing-for-industrial-optimization",
-      "explainer_text": {
-        "headline": "Qubits hold many possible schedules in superposition, then read out as one.",
-        "caption": "Even a marginal improvement in a production schedule can bring substantial savings, though fully fault-tolerant quantum computers are still distant."
-      },
-      "description": [
-        "Quantum computing for industrial optimization targets hard scheduling, routing, network-design, and resource-allocation problems using quantum annealing, QAOA, and variational hybrid algorithms integrated with classical supercomputers.",
-        "Piloted across manufacturing, telecommunications, energy dispatch, and logistics, current noisy intermediate-scale quantum (NISQ) hardware serves primarily for algorithm readiness and benchmarking until fault-tolerant logical qubits mature."
-      ],
-      "history": [
+        },
         {
           "level": 2,
-          "reached_on": "1988-07",
-          "event": "Apolloni, Cesa-Bianchi and De Falco present quantum annealing for combinatorial optimization at a 1988 conference; the journal paper 'Quantum stochastic optimization' (1989) tests it numerically on graph partitioning.",
+          "reached_on": "2020-10-08",
+          "event": "US DoD released its first enterprise-wide Data Strategy. It names a chief data officer council as governance authority and ties AI adoption to trusted, governed data, with a section on AI training data as an asset.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Quantum_annealing",
-            "title": "Quantum annealing"
+            "url": "https://nextgov.com/analytics-data/2020/10/dod-unveils-first-enterprisewide-data-strategy/169112",
+            "title": "DOD unveils first enterprisewide data strategy"
           }
         },
         {
           "level": 3,
-          "reached_on": "1999",
-          "event": "Brooke, Bitko, Rosenbaum and Aeppli report the first experimental quantum annealing, in a LiHoYF Ising glass magnet (Science 284:779).",
+          "reached_on": "2021-05",
+          "event": "DAIS ITA researchers (sponsored by US Army Research Laboratory and UK MoD) published an implemented system that records ML training-data contributions in a verifiable bill of materials and uses a web tool, the AI Scrutineer, to flag biased or discredited datasets.",
+          "confidence": "low",
+          "source": {
+            "url": "https://dais-legacy.org/doc-8033/",
+            "title": "Providing Assurance and Scrutability on Shared Data and Machine Learning Models with Verifiable Credentials"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "By 2022, 65% of Enterprises Will Task CIOs to Transform and Modernize Governance Policies to Seize the Opportunities and Confront New Risks Posed by AI, ML, and Data Privacy and Ethics",
+          "verdict": null,
+          "about": {
+            "title": "AI and data governance",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/idc-futurescape-2018-013"
+        }
+      ]
+    },
+    "tech:quantum-logistics-optimization-bc53b6f7-2066-487d-a675-02cbd180e5d0": {
+      "level": 7,
+      "explainer": "quantum-logistics-optimization",
+      "explainer_text": {
+        "headline": "Quantum annealing treats route planning as a search for the lowest energy state.",
+        "caption": "The lowest state stands for the best route, but a practical speedup over classical methods is still unproven."
+      },
+      "description": [
+        "Classical logistics optimization faces combinatorial explosion as networks grow, so classical solvers rely on approximations and heuristics. The Traveling Salesperson Problem becomes computationally intractable at scale with conventional methods. Quantum annealing represents routing as energy minimization, and the system evolves toward the lowest-energy state corresponding to the optimal route. QAOA aims to find better solutions faster for TSP and VRP, potentially giving speedups over classical methods. Quantum optimization also extends to warehouse layout, inventory positioning and loading dock scheduling. Cloud-based quantum platforms make these capabilities accessible without owning hardware.",
+        "In January 2026, quantum annealing systems were being explored in pilot programs by logistics companies and automotive manufacturers. Hybrid classical-quantum workflows are a main research focus, and by January 2026 hybrid systems were entering pilot deployments with logistics providers and retailers. Logistics companies, quantum computing companies and research institutions are developing these applications.",
+        "As of April 2026, fully fault-tolerant quantum computers remain in development. Quantum optimization for logistics is an active research area with some commercial interest, and challenges include proving speedups, problem size and practical advantage."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1994-04",
+          "event": "Finnila et al. at Brown University introduce quantum annealing, a method to find extrema of multidimensional functions, tested on Lennard-Jones clusters.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Quantum_annealing",
-            "title": "Quantum annealing"
+            "url": "https://arxiv.org/abs/chem-ph/9404003",
+            "title": "Quantum Annealing: A New Method for Minimizing Multidimensional Functions"
           }
         },
         {
-          "level": 4,
-          "reached_on": "2007-02-13",
-          "event": "D-Wave shows a 16-qubit prototype at the Computer History Museum running a seating-plan problem, Sudoku and a database search.",
+          "level": 2,
+          "reached_on": "2004-02-12",
+          "event": "Martonak, Santoro and Tosatti formulate quantum annealing for the Traveling Salesman Problem (path-integral Monte Carlo on a classical computer) and test it on a 1002-city TSPLIB instance.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.nature.com/news/2007/070212/full/news070212-8.html",
-            "title": "Quantum computer prototype debuts (Nature news, 15 February 2007)"
+            "url": "https://arxiv.org/abs/cond-mat/0402330",
+            "title": "Quantum annealing of the Traveling Salesman Problem"
           }
         },
         {
-          "level": 6,
-          "reached_on": "2016",
-          "event": "Volkswagen demonstrates congestion-free taxi route optimization for Beijing with quantum computing.",
+          "level": 3,
+          "reached_on": "2017-08-04",
+          "event": "Volkswagen researchers map a traffic flow optimization problem (routing cars in dense road networks) to QUBO and run it with a hybrid quantum-classical approach on D-Wave processors.",
+          "confidence": "low",
+          "source": {
+            "url": "https://arxiv.org/abs/1708.01625",
+            "title": "Traffic flow optimization using a quantum annealer"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2018-11-01",
+          "event": "DENSO reports a D-Wave 2000Q cut the routing time of automated guided vehicles in its factories by 15% against conventional computers.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-optimizes-traffic-flow-with-quantum-computers-16995",
-            "title": "Volkswagen optimizes traffic flow with quantum computers"
+            "url": "https://www.dwavequantum.com/company/newsroom/press-release/denso-improves-factory-automation-routing-by-15-with-d-wave/",
+            "title": "DENSO Improves Factory Automation Routing by 15% with D-Wave"
           }
         },
         {
           "level": 7,
           "reached_on": "2019-11-04",
-          "event": "Volkswagen runs a pilot in Lisbon with transit operator CARRIS: nine buses routed by a D-Wave quantum computer during Web Summit (4-8 November 2019).",
+          "event": "Volkswagen runs a pilot in Lisbon during Web Summit in which a D-Wave quantum computer calculates routes for nine Carris buses in near real time.",
           "confidence": "high",
           "source": {
             "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-optimizes-traffic-flow-with-quantum-computers-16995",
             "title": "Volkswagen optimizes traffic flow with quantum computers"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2025-03-31",
-          "event": "Ford Otosan deploys a hybrid quantum application in production to sequence vehicles on its Ford Transit line, using D-Wave hybrid solvers through the Leap cloud service.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://thequantuminsider.com/2025/04/02/ford-otosan-adopts-d-waves-quantum-powered-solvers-to-optimize-ford-transit-production-scheduling/",
-            "title": "Ford Otosan Adopts D-Wave's Quantum-Powered Solvers to Optimize Ford Transit Production Scheduling"
           }
         }
       ],
@@ -8207,6 +8230,240 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2017-011"
+        },
+        {
+          "year": 2024,
+          "statement": "Companies can increase the control of the flow of goods, maximize fuel efficiency, and increase sustainability when they are able to optimize routes in real time, while still delivering their goods on time.",
+          "verdict": null,
+          "about": {
+            "title": "Real-Time Optimization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-666"
+        },
+        {
+          "year": 2025,
+          "statement": "The ability to optimize logistics in the moment positions companies to make the most of their container space, better allocate resources to reduce costs, and scale their supply chains.",
+          "verdict": null,
+          "about": {
+            "title": "Real-Time Optimization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-647"
+        }
+      ]
+    },
+    "tech:quantum-logistics-optimization-11d6e388-dd91-4a43-9767-7dfaf48df3c1": {
+      "level": 7,
+      "explainer": "quantum-logistics-optimization",
+      "explainer_text": {
+        "headline": "Quantum annealing treats route planning as a search for the lowest energy state.",
+        "caption": "The lowest state stands for the best route, but a practical speedup over classical methods is still unproven."
+      },
+      "description": [
+        "Classical logistics optimization faces combinatorial explosion as networks grow, so classical solvers rely on approximations and heuristics. The Traveling Salesperson Problem becomes computationally intractable at scale with conventional methods. Quantum annealing represents routing as energy minimization, and the system evolves toward the lowest-energy state corresponding to the optimal route. QAOA aims to find better solutions faster for TSP and VRP, potentially giving speedups over classical methods. Quantum optimization also extends to warehouse layout, inventory positioning and loading dock scheduling. Cloud-based quantum platforms make these capabilities accessible without owning hardware.",
+        "In January 2026, quantum annealing systems were being explored in pilot programs by logistics companies and automotive manufacturers. Hybrid classical-quantum workflows are a main research focus, and by January 2026 hybrid systems were entering pilot deployments with logistics providers and retailers. Logistics companies, quantum computing companies and research institutions are developing these applications.",
+        "As of April 2026, fully fault-tolerant quantum computers remain in development. Quantum optimization for logistics is an active research area with some commercial interest, and challenges include proving speedups, problem size and practical advantage."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1994-04",
+          "event": "Finnila et al. at Brown University introduce quantum annealing, a method to find extrema of multidimensional functions, tested on Lennard-Jones clusters.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/chem-ph/9404003",
+            "title": "Quantum Annealing: A New Method for Minimizing Multidimensional Functions"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2004-02-12",
+          "event": "Martonak, Santoro and Tosatti formulate quantum annealing for the Traveling Salesman Problem (path-integral Monte Carlo on a classical computer) and test it on a 1002-city TSPLIB instance.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/cond-mat/0402330",
+            "title": "Quantum annealing of the Traveling Salesman Problem"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2017-08-04",
+          "event": "Volkswagen researchers map a traffic flow optimization problem (routing cars in dense road networks) to QUBO and run it with a hybrid quantum-classical approach on D-Wave processors.",
+          "confidence": "low",
+          "source": {
+            "url": "https://arxiv.org/abs/1708.01625",
+            "title": "Traffic flow optimization using a quantum annealer"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2018-11-01",
+          "event": "DENSO reports a D-Wave 2000Q cut the routing time of automated guided vehicles in its factories by 15% against conventional computers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.dwavequantum.com/company/newsroom/press-release/denso-improves-factory-automation-routing-by-15-with-d-wave/",
+            "title": "DENSO Improves Factory Automation Routing by 15% with D-Wave"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-11-04",
+          "event": "Volkswagen runs a pilot in Lisbon during Web Summit in which a D-Wave quantum computer calculates routes for nine Carris buses in near real time.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-optimizes-traffic-flow-with-quantum-computers-16995",
+            "title": "Volkswagen optimizes traffic flow with quantum computers"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2017,
+          "statement": "In the next three to five years, expect to see business use cases emerge and pioneering deployments accelerate around these once-futuristic technologies.",
+          "verdict": "faded",
+          "about": {
+            "title": "Quantum computing (quantum optimization)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2017-011"
+        },
+        {
+          "year": 2024,
+          "statement": "Companies can increase the control of the flow of goods, maximize fuel efficiency, and increase sustainability when they are able to optimize routes in real time, while still delivering their goods on time.",
+          "verdict": null,
+          "about": {
+            "title": "Real-Time Optimization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-666"
+        },
+        {
+          "year": 2025,
+          "statement": "The ability to optimize logistics in the moment positions companies to make the most of their container space, better allocate resources to reduce costs, and scale their supply chains.",
+          "verdict": null,
+          "about": {
+            "title": "Real-Time Optimization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-647"
+        }
+      ]
+    },
+    "tech:autonomous-inventory-scanning-drones-96e203d5-dd0b-4dc2-a5b2-64d0270195f8": {
+      "level": 9,
+      "explainer": "autonomous-inventory-scanning-drones",
+      "explainer_text": {
+        "headline": "A drone maps the warehouse, flies up to the shelves and reads what is stored there.",
+        "caption": "Stock can be checked near-continuously instead of in periodic batches, and misplaced items can be spotted."
+      },
+      "description": [
+        "Autonomous inventory scanning drones automate warehouse cycle counting using aerial robotics equipped with cameras, RFID readers, and navigation sensors. They employ SLAM algorithms for mapping and localization, enabling them to access high shelving and systematically scan inventory. This addresses the inefficiency and inaccuracy of manual counting methods in high-throughput distribution centers.",
+        "The technology offers a shift from periodic batch counting to near-continuous verification, significantly improving inventory accuracy and reducing labor costs. It is particularly valuable for high-value goods, perishables, and regulatory compliance. Drones can also identify misplaced items or safety hazards, feeding data into warehouse management systems.",
+        "Early commercial deployments in large distribution centers show accuracy improvements from 95-97% to over 99% while reducing labor hours. Integration with AI for predictive analytics is an emerging evolution, positioning drones as key components in autonomous warehouse operations."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2013-03-15",
+          "event": "Azure Sky Group filed a patent for a drone with an RFID reader that sends tag data and location to an inventory management system.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US8989922B2/en",
+            "title": "Modular drone and methods for use (US8989922B2)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2013",
+          "event": "University of Nebraska-Lincoln presented a micro-aerial vehicle on an Ascending Technologies Pelican quadrotor. It maps the floor, plans its path and scans passive RFID tags for indoor inventorying, using only onboard sensing and processing.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://digitalcommons.unl.edu/electricalengineeringfacpub/300",
+            "title": "Automated Indoor RFID Inventorying using a Self-Guided Micro-Aerial Vehicle"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-07",
+          "event": "Hardis Group began real-conditions tests of its Eyesee autonomous inventory drone prototype (built with Squadrone System) in FM Logistic's Satolas warehouse; FM Logistic's business teams were to test it from September 2016.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.eyesee-drone.com/inventory-taking-drone-hardis-group-launches-real-life-prototype-testing-phase/",
+            "title": "Inventory-taking drone: Hardis Group launches real-life prototype testing phase"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2026-06",
+          "event": "Several suppliers run autonomous inventory drones for named customers: Gather AI at Geodis, Verity at Scholl and DSV, Corvus Robotics at Dermalogica (52 scans a year). Maersk, UPS and IKEA deployments with Verity were reported in 2023 and 2024.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.techtarget.com/ai/feature/Autonomous-warehouse-drones-streamline-inventory-control",
+            "title": "Autonomous warehouse drones streamline inventory control"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2015,
+          "statement": "Deloitte predicts that in 2015, the active base of non-military drones costing $200 or more should exceed one million units for the first time.",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2015-002"
+        },
+        {
+          "year": 2015,
+          "statement": "Drones",
+          "verdict": "recycled",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-059"
+        },
+        {
+          "year": 2020,
+          "statement": "Drones",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-182"
+        },
+        {
+          "year": 2021,
+          "statement": "Drones have seen unprecedented market growth and rapid adoption across various industries, thanks to lower costs, easier manufacturing, and their effectiveness in a wide range of use cases.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-369"
+        },
+        {
+          "year": 2022,
+          "statement": "The global drone market continues to see unprecedented rise, and is expected to grow from a $15 billion market in 2020 to more than $90 billion by 2030, bolstered by its wide-ranging applications in defense, public safety, agriculture, weather monitoring, and enterprises.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-364"
+        },
+        {
+          "year": 2023,
+          "statement": "Airborne and seaborne drones can monitor previously inaccessible areas to obtain data to feed into forecasting models.",
+          "verdict": "faded",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-666"
         }
       ]
     },
@@ -8447,6 +8704,92 @@
         }
       ]
     },
+    "tech:quantum-computing-for-industrial-optimization-2b01bf51-8d23-4c87-bd00-32911782c66d": {
+      "level": 8,
+      "explainer": "quantum-computing-for-industrial-optimization",
+      "explainer_text": {
+        "headline": "Qubits hold many possible schedules in superposition, then read out as one.",
+        "caption": "Even a marginal improvement in a production schedule can bring substantial savings, though fully fault-tolerant quantum computers are still distant."
+      },
+      "description": [
+        "Quantum computing for industrial optimization targets hard scheduling, routing, network-design, and resource-allocation problems using quantum annealing, QAOA, and variational hybrid algorithms integrated with classical supercomputers.",
+        "Piloted across manufacturing, telecommunications, energy dispatch, and logistics, current noisy intermediate-scale quantum (NISQ) hardware serves primarily for algorithm readiness and benchmarking until fault-tolerant logical qubits mature."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1988-07",
+          "event": "Apolloni, Cesa-Bianchi and De Falco present quantum annealing for combinatorial optimization at a 1988 conference; the journal paper 'Quantum stochastic optimization' (1989) tests it numerically on graph partitioning.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Quantum_annealing",
+            "title": "Quantum annealing"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1999",
+          "event": "Brooke, Bitko, Rosenbaum and Aeppli report the first experimental quantum annealing, in a LiHoYF Ising glass magnet (Science 284:779).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Quantum_annealing",
+            "title": "Quantum annealing"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2007-02-13",
+          "event": "D-Wave shows a 16-qubit prototype at the Computer History Museum running a seating-plan problem, Sudoku and a database search.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nature.com/news/2007/070212/full/news070212-8.html",
+            "title": "Quantum computer prototype debuts (Nature news, 15 February 2007)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2016",
+          "event": "Volkswagen demonstrates congestion-free taxi route optimization for Beijing with quantum computing.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-optimizes-traffic-flow-with-quantum-computers-16995",
+            "title": "Volkswagen optimizes traffic flow with quantum computers"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-11-04",
+          "event": "Volkswagen runs a pilot in Lisbon with transit operator CARRIS: nine buses routed by a D-Wave quantum computer during Web Summit (4-8 November 2019).",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-optimizes-traffic-flow-with-quantum-computers-16995",
+            "title": "Volkswagen optimizes traffic flow with quantum computers"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2025-03-31",
+          "event": "Ford Otosan deploys a hybrid quantum application in production to sequence vehicles on its Ford Transit line, using D-Wave hybrid solvers through the Leap cloud service.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://thequantuminsider.com/2025/04/02/ford-otosan-adopts-d-waves-quantum-powered-solvers-to-optimize-ford-transit-production-scheduling/",
+            "title": "Ford Otosan Adopts D-Wave's Quantum-Powered Solvers to Optimize Ford Transit Production Scheduling"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2017,
+          "statement": "In the next three to five years, expect to see business use cases emerge and pioneering deployments accelerate around these once-futuristic technologies.",
+          "verdict": "faded",
+          "about": {
+            "title": "Quantum computing (quantum optimization)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2017-011"
+        }
+      ]
+    },
     "tech:autonomous-microgrids-d0ecccae-e39e-44dc-87de-95ee1da8fa2b": {
       "level": 6,
       "explainer": "autonomous-microgrids",
@@ -8600,197 +8943,28 @@
         }
       ]
     },
-    "tech:quantum-logistics-optimization-bc53b6f7-2066-487d-a675-02cbd180e5d0": {
-      "level": 7,
-      "explainer": "quantum-logistics-optimization",
+    "tech:geopolitical-risk-modeling-and-scenario-planning-7204a39e-2dda-496a-b04d-1ea9ba29e12a": {
+      "level": 8,
+      "explainer": "geopolitical-risk-modeling-and-scenario-planning",
       "explainer_text": {
-        "headline": "Quantum annealing treats route planning as a search for the lowest energy state.",
-        "caption": "The lowest state stands for the best route, but a practical speedup over classical methods is still unproven."
+        "headline": "AI runs simulated shocks through a supply network to expose weak dependencies before they break.",
+        "caption": "An organization can line up another source or position inventory ahead of a disruption, instead of reacting after it."
       },
       "description": [
-        "Classical logistics optimization faces combinatorial explosion as networks grow, so classical solvers rely on approximations and heuristics. The Traveling Salesperson Problem becomes computationally intractable at scale with conventional methods. Quantum annealing represents routing as energy minimization, and the system evolves toward the lowest-energy state corresponding to the optimal route. QAOA aims to find better solutions faster for TSP and VRP, potentially giving speedups over classical methods. Quantum optimization also extends to warehouse layout, inventory positioning and loading dock scheduling. Cloud-based quantum platforms make these capabilities accessible without owning hardware.",
-        "In January 2026, quantum annealing systems were being explored in pilot programs by logistics companies and automotive manufacturers. Hybrid classical-quantum workflows are a main research focus, and by January 2026 hybrid systems were entering pilot deployments with logistics providers and retailers. Logistics companies, quantum computing companies and research institutions are developing these applications.",
-        "As of April 2026, fully fault-tolerant quantum computers remain in development. Quantum optimization for logistics is an active research area with some commercial interest, and challenges include proving speedups, problem size and practical advantage."
+        "AI systems continuously monitor global geopolitical signals, including sanctions, conflicts, and trade policy shifts, to predict and mitigate supply chain disruptions. These platforms integrate diverse data streams like news feeds, satellite imagery, and regulatory filings, using machine learning and natural language processing to detect early warning signs. The core challenge addressed is the vulnerability of modern supply chains to sudden geopolitical shocks, which traditional reactive approaches fail to manage effectively.",
+        "These systems enable organizations to run thousands of simulations mapping potential disruption scenarios against their specific supply networks. This allows for proactive identification of vulnerable dependencies, development of alternative sourcing strategies, and strategic inventory positioning. Early adopters include multinational corporations and defense contractors, with growing interest in sectors like electronics, automotive, and pharmaceuticals where geopolitical exposure is high.",
+        "While adoption is increasing among large organizations with complex global operations, the technology is still maturing. Its application is becoming essential infrastructure for supply chain management, enabling greater agility in navigating an unpredictable geopolitical landscape. Further standardization and broader integration across industries will be key to its widespread impact."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1994-04",
-          "event": "Finnila et al. at Brown University introduce quantum annealing, a method to find extrema of multidimensional functions, tested on Lennard-Jones clusters.",
+          "level": 8,
+          "reached_on": "2019-04-17",
+          "event": "Interos wins a supply chain risk management contract from the F-35 Joint Program Office. Its AI SaaS platform maps real-time geopolitical and regional-conflict events onto the program's multi-tier supplier network.",
           "confidence": "medium",
           "source": {
-            "url": "https://arxiv.org/abs/chem-ph/9404003",
-            "title": "Quantum Annealing: A New Method for Minimizing Multidimensional Functions"
+            "url": "https://prnewswire.com/news-releases/interos-wins-supply-chain-risk-management-contract-for-f-35-fighter-jet-program-300833573.html",
+            "title": "Interos wins supply chain risk management contract for F-35 fighter jet program"
           }
-        },
-        {
-          "level": 2,
-          "reached_on": "2004-02-12",
-          "event": "Martonak, Santoro and Tosatti formulate quantum annealing for the Traveling Salesman Problem (path-integral Monte Carlo on a classical computer) and test it on a 1002-city TSPLIB instance.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/cond-mat/0402330",
-            "title": "Quantum annealing of the Traveling Salesman Problem"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2017-08-04",
-          "event": "Volkswagen researchers map a traffic flow optimization problem (routing cars in dense road networks) to QUBO and run it with a hybrid quantum-classical approach on D-Wave processors.",
-          "confidence": "low",
-          "source": {
-            "url": "https://arxiv.org/abs/1708.01625",
-            "title": "Traffic flow optimization using a quantum annealer"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-11-01",
-          "event": "DENSO reports a D-Wave 2000Q cut the routing time of automated guided vehicles in its factories by 15% against conventional computers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.dwavequantum.com/company/newsroom/press-release/denso-improves-factory-automation-routing-by-15-with-d-wave/",
-            "title": "DENSO Improves Factory Automation Routing by 15% with D-Wave"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-11-04",
-          "event": "Volkswagen runs a pilot in Lisbon during Web Summit in which a D-Wave quantum computer calculates routes for nine Carris buses in near real time.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-optimizes-traffic-flow-with-quantum-computers-16995",
-            "title": "Volkswagen optimizes traffic flow with quantum computers"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2017,
-          "statement": "In the next three to five years, expect to see business use cases emerge and pioneering deployments accelerate around these once-futuristic technologies.",
-          "verdict": "faded",
-          "about": {
-            "title": "Quantum computing (quantum optimization)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2017-011"
-        },
-        {
-          "year": 2024,
-          "statement": "Companies can increase the control of the flow of goods, maximize fuel efficiency, and increase sustainability when they are able to optimize routes in real time, while still delivering their goods on time.",
-          "verdict": null,
-          "about": {
-            "title": "Real-Time Optimization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-666"
-        },
-        {
-          "year": 2025,
-          "statement": "The ability to optimize logistics in the moment positions companies to make the most of their container space, better allocate resources to reduce costs, and scale their supply chains.",
-          "verdict": null,
-          "about": {
-            "title": "Real-Time Optimization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-647"
-        }
-      ]
-    },
-    "tech:quantum-logistics-optimization-11d6e388-dd91-4a43-9767-7dfaf48df3c1": {
-      "level": 7,
-      "explainer": "quantum-logistics-optimization",
-      "explainer_text": {
-        "headline": "Quantum annealing treats route planning as a search for the lowest energy state.",
-        "caption": "The lowest state stands for the best route, but a practical speedup over classical methods is still unproven."
-      },
-      "description": [
-        "Classical logistics optimization faces combinatorial explosion as networks grow, so classical solvers rely on approximations and heuristics. The Traveling Salesperson Problem becomes computationally intractable at scale with conventional methods. Quantum annealing represents routing as energy minimization, and the system evolves toward the lowest-energy state corresponding to the optimal route. QAOA aims to find better solutions faster for TSP and VRP, potentially giving speedups over classical methods. Quantum optimization also extends to warehouse layout, inventory positioning and loading dock scheduling. Cloud-based quantum platforms make these capabilities accessible without owning hardware.",
-        "In January 2026, quantum annealing systems were being explored in pilot programs by logistics companies and automotive manufacturers. Hybrid classical-quantum workflows are a main research focus, and by January 2026 hybrid systems were entering pilot deployments with logistics providers and retailers. Logistics companies, quantum computing companies and research institutions are developing these applications.",
-        "As of April 2026, fully fault-tolerant quantum computers remain in development. Quantum optimization for logistics is an active research area with some commercial interest, and challenges include proving speedups, problem size and practical advantage."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1994-04",
-          "event": "Finnila et al. at Brown University introduce quantum annealing, a method to find extrema of multidimensional functions, tested on Lennard-Jones clusters.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/chem-ph/9404003",
-            "title": "Quantum Annealing: A New Method for Minimizing Multidimensional Functions"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2004-02-12",
-          "event": "Martonak, Santoro and Tosatti formulate quantum annealing for the Traveling Salesman Problem (path-integral Monte Carlo on a classical computer) and test it on a 1002-city TSPLIB instance.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/cond-mat/0402330",
-            "title": "Quantum annealing of the Traveling Salesman Problem"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2017-08-04",
-          "event": "Volkswagen researchers map a traffic flow optimization problem (routing cars in dense road networks) to QUBO and run it with a hybrid quantum-classical approach on D-Wave processors.",
-          "confidence": "low",
-          "source": {
-            "url": "https://arxiv.org/abs/1708.01625",
-            "title": "Traffic flow optimization using a quantum annealer"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-11-01",
-          "event": "DENSO reports a D-Wave 2000Q cut the routing time of automated guided vehicles in its factories by 15% against conventional computers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.dwavequantum.com/company/newsroom/press-release/denso-improves-factory-automation-routing-by-15-with-d-wave/",
-            "title": "DENSO Improves Factory Automation Routing by 15% with D-Wave"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-11-04",
-          "event": "Volkswagen runs a pilot in Lisbon during Web Summit in which a D-Wave quantum computer calculates routes for nine Carris buses in near real time.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-optimizes-traffic-flow-with-quantum-computers-16995",
-            "title": "Volkswagen optimizes traffic flow with quantum computers"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2017,
-          "statement": "In the next three to five years, expect to see business use cases emerge and pioneering deployments accelerate around these once-futuristic technologies.",
-          "verdict": "faded",
-          "about": {
-            "title": "Quantum computing (quantum optimization)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2017-011"
-        },
-        {
-          "year": 2024,
-          "statement": "Companies can increase the control of the flow of goods, maximize fuel efficiency, and increase sustainability when they are able to optimize routes in real time, while still delivering their goods on time.",
-          "verdict": null,
-          "about": {
-            "title": "Real-Time Optimization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-666"
-        },
-        {
-          "year": 2025,
-          "statement": "The ability to optimize logistics in the moment positions companies to make the most of their container space, better allocate resources to reduce costs, and scale their supply chains.",
-          "verdict": null,
-          "about": {
-            "title": "Real-Time Optimization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-647"
         }
       ]
     },
@@ -8988,123 +9162,6 @@
         }
       ]
     },
-    "tech:autonomous-inventory-scanning-drones-96e203d5-dd0b-4dc2-a5b2-64d0270195f8": {
-      "level": 9,
-      "explainer": "autonomous-inventory-scanning-drones",
-      "explainer_text": {
-        "headline": "A drone maps the warehouse, flies up to the shelves and reads what is stored there.",
-        "caption": "Stock can be checked near-continuously instead of in periodic batches, and misplaced items can be spotted."
-      },
-      "description": [
-        "Autonomous inventory scanning drones automate warehouse cycle counting using aerial robotics equipped with cameras, RFID readers, and navigation sensors. They employ SLAM algorithms for mapping and localization, enabling them to access high shelving and systematically scan inventory. This addresses the inefficiency and inaccuracy of manual counting methods in high-throughput distribution centers.",
-        "The technology offers a shift from periodic batch counting to near-continuous verification, significantly improving inventory accuracy and reducing labor costs. It is particularly valuable for high-value goods, perishables, and regulatory compliance. Drones can also identify misplaced items or safety hazards, feeding data into warehouse management systems.",
-        "Early commercial deployments in large distribution centers show accuracy improvements from 95-97% to over 99% while reducing labor hours. Integration with AI for predictive analytics is an emerging evolution, positioning drones as key components in autonomous warehouse operations."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2013-03-15",
-          "event": "Azure Sky Group filed a patent for a drone with an RFID reader that sends tag data and location to an inventory management system.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US8989922B2/en",
-            "title": "Modular drone and methods for use (US8989922B2)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2013",
-          "event": "University of Nebraska-Lincoln presented a micro-aerial vehicle on an Ascending Technologies Pelican quadrotor. It maps the floor, plans its path and scans passive RFID tags for indoor inventorying, using only onboard sensing and processing.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://digitalcommons.unl.edu/electricalengineeringfacpub/300",
-            "title": "Automated Indoor RFID Inventorying using a Self-Guided Micro-Aerial Vehicle"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-07",
-          "event": "Hardis Group began real-conditions tests of its Eyesee autonomous inventory drone prototype (built with Squadrone System) in FM Logistic's Satolas warehouse; FM Logistic's business teams were to test it from September 2016.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.eyesee-drone.com/inventory-taking-drone-hardis-group-launches-real-life-prototype-testing-phase/",
-            "title": "Inventory-taking drone: Hardis Group launches real-life prototype testing phase"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2026-06",
-          "event": "Several suppliers run autonomous inventory drones for named customers: Gather AI at Geodis, Verity at Scholl and DSV, Corvus Robotics at Dermalogica (52 scans a year). Maersk, UPS and IKEA deployments with Verity were reported in 2023 and 2024.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.techtarget.com/ai/feature/Autonomous-warehouse-drones-streamline-inventory-control",
-            "title": "Autonomous warehouse drones streamline inventory control"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2015,
-          "statement": "Deloitte predicts that in 2015, the active base of non-military drones costing $200 or more should exceed one million units for the first time.",
-          "verdict": "ungradable",
-          "about": {
-            "title": "Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2015-002"
-        },
-        {
-          "year": 2015,
-          "statement": "Drones",
-          "verdict": "recycled",
-          "about": {
-            "title": "Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-059"
-        },
-        {
-          "year": 2020,
-          "statement": "Drones",
-          "verdict": "persisted",
-          "about": {
-            "title": "Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-182"
-        },
-        {
-          "year": 2021,
-          "statement": "Drones have seen unprecedented market growth and rapid adoption across various industries, thanks to lower costs, easier manufacturing, and their effectiveness in a wide range of use cases.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-369"
-        },
-        {
-          "year": 2022,
-          "statement": "The global drone market continues to see unprecedented rise, and is expected to grow from a $15 billion market in 2020 to more than $90 billion by 2030, bolstered by its wide-ranging applications in defense, public safety, agriculture, weather monitoring, and enterprises.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-364"
-        },
-        {
-          "year": 2023,
-          "statement": "Airborne and seaborne drones can monitor previously inaccessible areas to obtain data to feed into forecasting models.",
-          "verdict": "faded",
-          "about": {
-            "title": "Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-666"
-        }
-      ]
-    },
     "tech:autonomous-delivery-robots-600c6569-2e88-4c5b-90b5-b4ac0cb35f0e": {
       "level": 9,
       "explainer": "last-mile-delivery-droids",
@@ -9258,63 +9315,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-413"
-        }
-      ]
-    },
-    "tech:data-governance-for-defense-ai-5aab9a9f-1d8f-4177-ad65-1f604dd40781": {
-      "level": 3,
-      "explainer": "data-governance-for-defense-ai",
-      "explainer_text": {
-        "headline": "Defense training data passes through redaction, bias checks and access controls with its origin on record.",
-        "caption": "The training set keeps a chain of custody, which supports accountability for the military AI built on it."
-      },
-      "description": [
-        "Defense artificial intelligence systems require robust data governance to ensure training data adheres to legal, ethical, and security standards. This involves frameworks and technical pipelines for lawful, representative, and secure datasets, crucial for operational success and international law compliance. Unlike commercial AI, defense applications must manage classified information, coalition data-sharing agreements, and international humanitarian law. Technical mechanisms include automated redaction, provenance tracking, and bias detection calibrated for military contexts.",
-        "The sector's unique challenges, such as life-or-death scenarios where bias can have severe consequences, necessitate these governance systems. Traditional commercial approaches are insufficient due to classified intelligence and adversarial data. Governance addresses this through clear chains of custody, multi-tiered access controls, and standardized curation protocols. It also enables interoperability among allies by establishing common standards for data formatting and labeling, while maintaining sovereign control.",
-        "Current implementations are largely within classified programs, with growing adoption across NATO allies. Early integration is seen in intelligence analysis and autonomous navigation systems, particularly for target recognition. Research indicates a trend towards more sophisticated, context-aware architectures, shaping the future development and accountability of military AI."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2020-02-24",
-          "event": "US DoD adopted five AI ethical principles. The Traceable principle requires transparent and auditable methodologies, data sources and design procedures for defense AI.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.army.mil/article/233690/dod_adopts_5_principles_of_artificial_intelligence_ethics",
-            "title": "DOD adopts 5 principles of artificial intelligence ethics"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2020-10-08",
-          "event": "US DoD released its first enterprise-wide Data Strategy. It names a chief data officer council as governance authority and ties AI adoption to trusted, governed data, with a section on AI training data as an asset.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://nextgov.com/analytics-data/2020/10/dod-unveils-first-enterprisewide-data-strategy/169112",
-            "title": "DOD unveils first enterprisewide data strategy"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2021-05",
-          "event": "DAIS ITA researchers (sponsored by US Army Research Laboratory and UK MoD) published an implemented system that records ML training-data contributions in a verifiable bill of materials and uses a web tool, the AI Scrutineer, to flag biased or discredited datasets.",
-          "confidence": "low",
-          "source": {
-            "url": "https://dais-legacy.org/doc-8033/",
-            "title": "Providing Assurance and Scrutability on Shared Data and Machine Learning Models with Verifiable Credentials"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2018,
-          "statement": "By 2022, 65% of Enterprises Will Task CIOs to Transform and Modernize Governance Policies to Seize the Opportunities and Confront New Risks Posed by AI, ML, and Data Privacy and Ethics",
-          "verdict": null,
-          "about": {
-            "title": "AI and data governance",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/idc-futurescape-2018-013"
         }
       ]
     }
