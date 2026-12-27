@@ -8099,109 +8099,6 @@
         }
       ]
     },
-    "tech:autonomous-microgrids-d0ecccae-e39e-44dc-87de-95ee1da8fa2b": {
-      "level": 6,
-      "explainer": "autonomous-microgrids",
-      "explainer_text": {
-        "headline": "When the main grid is disturbed, a microgrid disconnects and runs on its own.",
-        "caption": "Local solar, wind and battery storage can keep essential services such as hospitals and data centers powered."
-      },
-      "description": [
-        "Autonomous microgrids integrate distributed energy sources, battery storage, and automated control software to maintain voltage and frequency stability with minimal human intervention. They operate grid-connected to minimize energy bills and seamlessly island during macro-grid failures.",
-        "Deployed across critical facilities, military bases, remote communities, and commercial campuses, falling battery prices and smart inverters are accelerating adoption while utility interconnection standards continue to evolve."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "2005",
-          "event": "NEDO microgrid at Aichi Expo 2005 (fuel cells, PV, NaS battery, all inverter-based) separated from the utility grid and ran in isolated operation, with stable load response for about three weeks, in a field test at the Expo site.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.jstage.jst.go.jp/article/ieejpes/127/1/127_1_145/_article/-char/en",
-            "title": "A Study of Isolated Operation of a Microgrid Configured with New Energy Generators"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2018,
-          "statement": "Microgrid reaches widespread global use around 2033",
-          "verdict": null,
-          "about": {
-            "title": "Microgrids",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-057"
-        },
-        {
-          "year": 2023,
-          "statement": "Sectioning off the electric grid into unlimited microgrids can keep power flowing even when other sections are taken offline to work through storm damage, wildfires, or cyberattacks.",
-          "verdict": "faded",
-          "about": {
-            "title": "Microgrids",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-123"
-        }
-      ]
-    },
-    "tech:data-governance-for-defense-ai-5aab9a9f-1d8f-4177-ad65-1f604dd40781": {
-      "level": 3,
-      "explainer": "data-governance-for-defense-ai",
-      "explainer_text": {
-        "headline": "Defense training data passes through redaction, bias checks and access controls with its origin on record.",
-        "caption": "The training set keeps a chain of custody, which supports accountability for the military AI built on it."
-      },
-      "description": [
-        "Defense artificial intelligence systems require robust data governance to ensure training data adheres to legal, ethical, and security standards. This involves frameworks and technical pipelines for lawful, representative, and secure datasets, crucial for operational success and international law compliance. Unlike commercial AI, defense applications must manage classified information, coalition data-sharing agreements, and international humanitarian law. Technical mechanisms include automated redaction, provenance tracking, and bias detection calibrated for military contexts.",
-        "The sector's unique challenges, such as life-or-death scenarios where bias can have severe consequences, necessitate these governance systems. Traditional commercial approaches are insufficient due to classified intelligence and adversarial data. Governance addresses this through clear chains of custody, multi-tiered access controls, and standardized curation protocols. It also enables interoperability among allies by establishing common standards for data formatting and labeling, while maintaining sovereign control.",
-        "Current implementations are largely within classified programs, with growing adoption across NATO allies. Early integration is seen in intelligence analysis and autonomous navigation systems, particularly for target recognition. Research indicates a trend towards more sophisticated, context-aware architectures, shaping the future development and accountability of military AI."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2020-02-24",
-          "event": "US DoD adopted five AI ethical principles. The Traceable principle requires transparent and auditable methodologies, data sources and design procedures for defense AI.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.army.mil/article/233690/dod_adopts_5_principles_of_artificial_intelligence_ethics",
-            "title": "DOD adopts 5 principles of artificial intelligence ethics"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2020-10-08",
-          "event": "US DoD released its first enterprise-wide Data Strategy. It names a chief data officer council as governance authority and ties AI adoption to trusted, governed data, with a section on AI training data as an asset.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://nextgov.com/analytics-data/2020/10/dod-unveils-first-enterprisewide-data-strategy/169112",
-            "title": "DOD unveils first enterprisewide data strategy"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2021-05",
-          "event": "DAIS ITA researchers (sponsored by US Army Research Laboratory and UK MoD) published an implemented system that records ML training-data contributions in a verifiable bill of materials and uses a web tool, the AI Scrutineer, to flag biased or discredited datasets.",
-          "confidence": "low",
-          "source": {
-            "url": "https://dais-legacy.org/doc-8033/",
-            "title": "Providing Assurance and Scrutability on Shared Data and Machine Learning Models with Verifiable Credentials"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2018,
-          "statement": "By 2022, 65% of Enterprises Will Task CIOs to Transform and Modernize Governance Policies to Seize the Opportunities and Confront New Risks Posed by AI, ML, and Data Privacy and Ethics",
-          "verdict": null,
-          "about": {
-            "title": "AI and data governance",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/idc-futurescape-2018-013"
-        }
-      ]
-    },
     "tech:geopolitical-risk-modeling-and-scenario-planning-7204a39e-2dda-496a-b04d-1ea9ba29e12a": {
       "level": 8,
       "explainer": "geopolitical-risk-modeling-and-scenario-planning",
@@ -8224,123 +8121,6 @@
             "url": "https://prnewswire.com/news-releases/interos-wins-supply-chain-risk-management-contract-for-f-35-fighter-jet-program-300833573.html",
             "title": "Interos wins supply chain risk management contract for F-35 fighter jet program"
           }
-        }
-      ]
-    },
-    "tech:autonomous-inventory-scanning-drones-96e203d5-dd0b-4dc2-a5b2-64d0270195f8": {
-      "level": 9,
-      "explainer": "autonomous-inventory-scanning-drones",
-      "explainer_text": {
-        "headline": "A drone maps the warehouse, flies up to the shelves and reads what is stored there.",
-        "caption": "Stock can be checked near-continuously instead of in periodic batches, and misplaced items can be spotted."
-      },
-      "description": [
-        "Autonomous inventory scanning drones automate warehouse cycle counting using aerial robotics equipped with cameras, RFID readers, and navigation sensors. They employ SLAM algorithms for mapping and localization, enabling them to access high shelving and systematically scan inventory. This addresses the inefficiency and inaccuracy of manual counting methods in high-throughput distribution centers.",
-        "The technology offers a shift from periodic batch counting to near-continuous verification, significantly improving inventory accuracy and reducing labor costs. It is particularly valuable for high-value goods, perishables, and regulatory compliance. Drones can also identify misplaced items or safety hazards, feeding data into warehouse management systems.",
-        "Early commercial deployments in large distribution centers show accuracy improvements from 95-97% to over 99% while reducing labor hours. Integration with AI for predictive analytics is an emerging evolution, positioning drones as key components in autonomous warehouse operations."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2013-03-15",
-          "event": "Azure Sky Group filed a patent for a drone with an RFID reader that sends tag data and location to an inventory management system.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US8989922B2/en",
-            "title": "Modular drone and methods for use (US8989922B2)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2013",
-          "event": "University of Nebraska-Lincoln presented a micro-aerial vehicle on an Ascending Technologies Pelican quadrotor. It maps the floor, plans its path and scans passive RFID tags for indoor inventorying, using only onboard sensing and processing.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://digitalcommons.unl.edu/electricalengineeringfacpub/300",
-            "title": "Automated Indoor RFID Inventorying using a Self-Guided Micro-Aerial Vehicle"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-07",
-          "event": "Hardis Group began real-conditions tests of its Eyesee autonomous inventory drone prototype (built with Squadrone System) in FM Logistic's Satolas warehouse; FM Logistic's business teams were to test it from September 2016.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.eyesee-drone.com/inventory-taking-drone-hardis-group-launches-real-life-prototype-testing-phase/",
-            "title": "Inventory-taking drone: Hardis Group launches real-life prototype testing phase"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2026-06",
-          "event": "Several suppliers run autonomous inventory drones for named customers: Gather AI at Geodis, Verity at Scholl and DSV, Corvus Robotics at Dermalogica (52 scans a year). Maersk, UPS and IKEA deployments with Verity were reported in 2023 and 2024.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.techtarget.com/ai/feature/Autonomous-warehouse-drones-streamline-inventory-control",
-            "title": "Autonomous warehouse drones streamline inventory control"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2015,
-          "statement": "Deloitte predicts that in 2015, the active base of non-military drones costing $200 or more should exceed one million units for the first time.",
-          "verdict": "ungradable",
-          "about": {
-            "title": "Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2015-002"
-        },
-        {
-          "year": 2015,
-          "statement": "Drones",
-          "verdict": "recycled",
-          "about": {
-            "title": "Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-059"
-        },
-        {
-          "year": 2020,
-          "statement": "Drones",
-          "verdict": "persisted",
-          "about": {
-            "title": "Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-182"
-        },
-        {
-          "year": 2021,
-          "statement": "Drones have seen unprecedented market growth and rapid adoption across various industries, thanks to lower costs, easier manufacturing, and their effectiveness in a wide range of use cases.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-369"
-        },
-        {
-          "year": 2022,
-          "statement": "The global drone market continues to see unprecedented rise, and is expected to grow from a $15 billion market in 2020 to more than $90 billion by 2030, bolstered by its wide-ranging applications in defense, public safety, agriculture, weather monitoring, and enterprises.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-364"
-        },
-        {
-          "year": 2023,
-          "statement": "Airborne and seaborne drones can monitor previously inaccessible areas to obtain data to feed into forecasting models.",
-          "verdict": "faded",
-          "about": {
-            "title": "Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-666"
         }
       ]
     },
@@ -8667,197 +8447,49 @@
         }
       ]
     },
-    "tech:autonomous-mobile-robots-5ee03d0c-82d8-4238-9656-91dfb30a0014": {
-      "level": 9,
-      "explainer": "autonomous-mobile-robots",
+    "tech:autonomous-microgrids-d0ecccae-e39e-44dc-87de-95ee1da8fa2b": {
+      "level": 6,
+      "explainer": "autonomous-microgrids",
       "explainer_text": {
-        "headline": "The robot maps its surroundings on board and finds a new way around what blocks it.",
-        "caption": "It can be deployed without floor modifications, so a factory or warehouse can be reconfigured quickly."
+        "headline": "When the main grid is disturbed, a microgrid disconnects and runs on its own.",
+        "caption": "Local solar, wind and battery storage can keep essential services such as hospitals and data centers powered."
       },
       "description": [
-        "Autonomous mobile robots (AMRs) navigate complex environments without fixed infrastructure, unlike automated guided vehicles (AGVs). AGVs rely on magnetic strips, wires or reflective tape embedded in floors. AMRs instead use sensor arrays that include lidar, cameras and ultrasonic sensors, combined with simultaneous localization and mapping (SLAM). SLAM lets an AMR build and continuously update a map while it determines its own position. Onboard processing lets the robot identify obstacles, plan routes and adapt in real time to changes such as people or moved inventory. AMRs typically run under fleet management software that coordinates units, assigns tasks by priority and proximity, and optimizes traffic flow. Advanced implementations use machine learning to improve navigation efficiency over time. Typical tasks include goods-to-person picking, sorting, pallet transport and inventory auditing.",
-        "Logistics faces pressure from e-commerce growth, labour shortages and demand for faster fulfilment. Manufacturing and warehousing also face pressure to raise throughput as costs rise. AMRs deploy without floor modifications, and a warehouse can be reconfigured without reprogramming robot routes. They offer modular automation that scales up or down with demand, including redeployment for peak seasons. Workers can then focus on tasks that need judgment while the robots handle repetitive transport. AMRs are particularly effective in high-mix, low-volume manufacturing, where early adopters include automotive, electronics and pharma.",
-        "By 2026, AMRs had matured beyond pilots and become a standard consideration in warehouse modernization. Robots from different manufacturers can increasingly operate in the same facility through standardized communication protocols. Integration with warehouse management and enterprise resource planning systems is becoming closer, which improves inventory visibility and production scheduling. AMRs are becoming fundamental infrastructure in modern logistics, and AI promises greater coordination among multiple robots."
+        "Autonomous microgrids integrate distributed energy sources, battery storage, and automated control software to maintain voltage and frequency stability with minimal human intervention. They operate grid-connected to minimize energy bills and seamlessly island during macro-grid failures.",
+        "Deployed across critical facilities, military bases, remote communities, and commercial campuses, falling battery prices and smart inverters are accelerating adoption while utility interconnection standards continue to evolve."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1985",
-          "event": "Chatila and Laumond proposed principles for a mobile robot to build a consistent world model and locate itself despite sensor uncertainty, choosing its own landmarks while exploring (HILARE robot).",
-          "confidence": "low",
-          "source": {
-            "url": "https://doi.org/10.1109/ROBOT.1985.1087373",
-            "title": "Position referencing and consistent world modeling for mobile robots"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1986",
-          "event": "Smith and Cheeseman published 'On the Representation and Estimation of Spatial Uncertainty', the seminal work behind SLAM for mobile robots that map and localize.",
+          "level": 6,
+          "reached_on": "2005",
+          "event": "NEDO microgrid at Aichi Expo 2005 (fuel cells, PV, NaS battery, all inverter-based) separated from the utility grid and ran in isolated operation, with stable load response for about three weeks, in a field test at the Expo site.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1991",
-          "event": "Leonard and Durrant-Whyte reported simultaneous map building and localization for an autonomous mobile robot (IROS 1991).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2007-09",
-          "event": "Giant Eagle received its first Seegrid vision-guided robotic truck, which navigates by its own camera map with no wires, tape or reflectors.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mmh.com/article/giant_eagle_makes_the_case_for_mobile_robots",
-            "title": "Giant Eagle makes the case for mobile robots"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2008-03",
-          "event": "Seegrid introduced the GT3 robotic tugger, which builds a 3D stereo-camera map and needs no wires, magnets or lasers; Daimler Trucks and GENCO (at a Sears site) reported operating it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mhlnews.com/archive/article/22041505/gt3",
-            "title": "GT3 (Seegrid announcement)"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2023",
-          "event": "ABI Research reports about 547,000 mobile robots shipped in 2023, with many suppliers (MiR, Omron, Otto, Zebra, Locus).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://abiresearch.com/press/mobile-robots-set-to-reach-28-million-shipments-by-2030-as-applications-expand-across-industries",
-            "title": "Mobile robots set to reach 2.8 million shipments by 2030"
+            "url": "https://www.jstage.jst.go.jp/article/ieejpes/127/1/127_1_145/_article/-char/en",
+            "title": "A Study of Isolated Operation of a Microgrid Configured with New Energy Generators"
           }
         }
       ],
       "forecasts": [
         {
           "year": 2018,
-          "statement": "Autonomous Mobile Robots: phase not stated, plateau in 5-10 years",
+          "statement": "Microgrid reaches widespread global use around 2033",
           "verdict": null,
           "about": {
-            "title": "Autonomous Mobile Robots",
+            "title": "Microgrids",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-017"
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-057"
         },
         {
-          "year": 2024,
-          "statement": "Autonomous cobots—robots that work next to human workers— and other equipment are augmenting the warehouse and delivery spheres with safety and efficiency.",
-          "verdict": null,
+          "year": 2023,
+          "statement": "Sectioning off the electric grid into unlimited microgrids can keep power flowing even when other sections are taken offline to work through storm damage, wildfires, or cyberattacks.",
+          "verdict": "faded",
           "about": {
-            "title": "Autonomous Cobots for Warehousing and Delivery",
+            "title": "Microgrids",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-677"
-        }
-      ]
-    },
-    "tech:autonomous-mobile-robots-amrs-0a148414-448a-4ce2-87c2-7eabd2ac54b2": {
-      "level": 9,
-      "explainer": "autonomous-mobile-robots",
-      "explainer_text": {
-        "headline": "The robot maps its surroundings on board and finds a new way around what blocks it.",
-        "caption": "It can be deployed without floor modifications, so a factory or warehouse can be reconfigured quickly."
-      },
-      "description": [
-        "Autonomous mobile robots (AMRs) navigate complex environments without fixed infrastructure, unlike automated guided vehicles (AGVs). AGVs rely on magnetic strips, wires or reflective tape embedded in floors. AMRs instead use sensor arrays that include lidar, cameras and ultrasonic sensors, combined with simultaneous localization and mapping (SLAM). SLAM lets an AMR build and continuously update a map while it determines its own position. Onboard processing lets the robot identify obstacles, plan routes and adapt in real time to changes such as people or moved inventory. AMRs typically run under fleet management software that coordinates units, assigns tasks by priority and proximity, and optimizes traffic flow. Advanced implementations use machine learning to improve navigation efficiency over time. Typical tasks include goods-to-person picking, sorting, pallet transport and inventory auditing.",
-        "Logistics faces pressure from e-commerce growth, labour shortages and demand for faster fulfilment. Manufacturing and warehousing also face pressure to raise throughput as costs rise. AMRs deploy without floor modifications, and a warehouse can be reconfigured without reprogramming robot routes. They offer modular automation that scales up or down with demand, including redeployment for peak seasons. Workers can then focus on tasks that need judgment while the robots handle repetitive transport. AMRs are particularly effective in high-mix, low-volume manufacturing, where early adopters include automotive, electronics and pharma.",
-        "By 2026, AMRs had matured beyond pilots and become a standard consideration in warehouse modernization. Robots from different manufacturers can increasingly operate in the same facility through standardized communication protocols. Integration with warehouse management and enterprise resource planning systems is becoming closer, which improves inventory visibility and production scheduling. AMRs are becoming fundamental infrastructure in modern logistics, and AI promises greater coordination among multiple robots."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1985",
-          "event": "Chatila and Laumond proposed principles for a mobile robot to build a consistent world model and locate itself despite sensor uncertainty, choosing its own landmarks while exploring (HILARE robot).",
-          "confidence": "low",
-          "source": {
-            "url": "https://doi.org/10.1109/ROBOT.1985.1087373",
-            "title": "Position referencing and consistent world modeling for mobile robots"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1986",
-          "event": "Smith and Cheeseman published 'On the Representation and Estimation of Spatial Uncertainty', the seminal work behind SLAM for mobile robots that map and localize.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1991",
-          "event": "Leonard and Durrant-Whyte reported simultaneous map building and localization for an autonomous mobile robot (IROS 1991).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2007-09",
-          "event": "Giant Eagle received its first Seegrid vision-guided robotic truck, which navigates by its own camera map with no wires, tape or reflectors.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mmh.com/article/giant_eagle_makes_the_case_for_mobile_robots",
-            "title": "Giant Eagle makes the case for mobile robots"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2008-03",
-          "event": "Seegrid introduced the GT3 robotic tugger, which builds a 3D stereo-camera map and needs no wires, magnets or lasers; Daimler Trucks and GENCO (at a Sears site) reported operating it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mhlnews.com/archive/article/22041505/gt3",
-            "title": "GT3 (Seegrid announcement)"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2023",
-          "event": "ABI Research reports about 547,000 mobile robots shipped in 2023, with many suppliers (MiR, Omron, Otto, Zebra, Locus).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://abiresearch.com/press/mobile-robots-set-to-reach-28-million-shipments-by-2030-as-applications-expand-across-industries",
-            "title": "Mobile robots set to reach 2.8 million shipments by 2030"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2018,
-          "statement": "Autonomous Mobile Robots: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Mobile Robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-017"
-        },
-        {
-          "year": 2024,
-          "statement": "Autonomous cobots—robots that work next to human workers— and other equipment are augmenting the warehouse and delivery spheres with safety and efficiency.",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Cobots for Warehousing and Delivery",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-677"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-123"
         }
       ]
     },
@@ -8965,162 +8597,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-646"
-        }
-      ]
-    },
-    "tech:autonomous-delivery-robots-600c6569-2e88-4c5b-90b5-b4ac0cb35f0e": {
-      "level": 9,
-      "explainer": "last-mile-delivery-droids",
-      "explainer_text": {
-        "headline": "A sidewalk robot senses its own way and carries the delivery at walking speed.",
-        "caption": "A single package no longer needs a conventional van, which means less traffic, less parking trouble and lower emissions."
-      },
-      "description": [
-        "Meituan, Neolix, and Idriverplus are deploying sidewalk and road-going delivery robots for food, packages, and groceries. By mid-2025, over 100 Chinese cities had opened roads to these vehicles, often before formal regulations were established. This approach allowed companies to gather real-world data to inform subsequent rules, with Meituan logging over 500,000 kilometers of autonomous delivery before national guidelines were issued.",
-        "The primary business case lies in 'last-mile' delivery within dense urban areas. These locations often face rising labor costs and traffic congestion that slow down human delivery services. The robots typically operate on sidewalks at speeds of 5-15 km/h, handling deliveries within a 3 km radius of a merchant. While adoption is significant in China, widespread international deployment is still developing."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2008-09",
-          "event": "Tsukuba Challenge 2007 teams ran robots autonomously for 1 km on outdoor pedestrian paths among real pedestrians and bicycles. Paper presented at IROS 2008.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1109/IROS.2008.4650584",
-            "title": "1Km autonomous robot navigation on outdoor pedestrian paths \"running the Tsukuba challenge 2007\""
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2014-08",
-          "event": "Starship Technologies built its first delivery-robot prototype in Tallinn.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.starship.xyz/about/",
-            "title": "About Starship Technologies"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2015",
-          "event": "Starship's robot '6C' was stealth-launched and drive-tested in European cities.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.starship.xyz/about/",
-            "title": "About Starship Technologies"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2015-11-05",
-          "event": "Starship publicly unveiled its six-wheeled delivery robot. It has camera and radar navigation, a 40 lb payload and remote-operator takeover. Pilots were announced for 2016.",
-          "confidence": "high",
-          "source": {
-            "url": "https://techcrunch.com/?p=1233695",
-            "title": "Starship Technologies unveils delivery robot (TechCrunch, 2015-11-05)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-07",
-          "event": "Starship began a pilot in London, Düsseldorf and Bern with Just Eat, Pronto, Metro Group and Hermes. It used real orders from paying customers, and robots were accompanied or remotely piloted.",
-          "confidence": "high",
-          "source": {
-            "url": "https://techcrunch.com/2016/07/06/self-driving-delivery-bots-europe/",
-            "title": "Self-driving delivery robots could soon be common sights in European cities"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-10-31",
-          "event": "Starship launched a paid commercial package delivery service in Milton Keynes at £7.99 per month. It followed the Co-op Monkston paid trial from April 2018, with a £1 delivery fee.",
-          "confidence": "high",
-          "source": {
-            "url": "https://venturebeat.com/business/starship-technologies-launches-commercial-package-delivery-service-using-autonomous-robots",
-            "title": "Starship Technologies launches commercial package delivery service using autonomous robots"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-10",
-          "event": "Starship reported 9.6M deliveries in 2025 across 270 locations, and the Serve Robotics fleet passed 1,000 third-generation robots. Several suppliers run at scale.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.starship.xyz/about/",
-            "title": "About Starship Technologies"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Autonomous Last Mile Logistics",
-          "verdict": "persisted",
-          "about": {
-            "title": "Autonomous Last Mile Logistics",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-142"
-        },
-        {
-          "year": 2020,
-          "statement": "The first truly autonomous vehicles won’t be transporting humans, but rather goods like pizza.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Autonomous Last Mile Logistics",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-202"
-        },
-        {
-          "year": 2021,
-          "statement": "Autonomous delivery is becoming more common, driven in part by an increased desire for contactless interactions brought about by the pandemic.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Autonomous Last Mile Delivery",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-373"
-        },
-        {
-          "year": 2022,
-          "statement": "During the pandemic, the desire for quick and contactless deliveries steadily rose, and there is little reason to think this desire will change.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Autonomous Last Mile Delivery",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-372"
-        },
-        {
-          "year": 2023,
-          "statement": "Last-Mile Delivery",
-          "verdict": "persisted",
-          "about": {
-            "title": "Last-Mile Delivery",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-398"
-        },
-        {
-          "year": 2024,
-          "statement": "Delivery robots and drones are significantly altering the logistics paradigm for last-mile delivery.",
-          "verdict": null,
-          "about": {
-            "title": "Last-Mile Delivery",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-423"
-        },
-        {
-          "year": 2025,
-          "statement": "The last-mile delivery sector is rapidly evolving as robots, drones, and autonomous vehicles become integral to logistics networks.",
-          "verdict": null,
-          "about": {
-            "title": "Last-Mile Delivery",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-413"
         }
       ]
     },
@@ -9315,6 +8791,530 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-647"
+        }
+      ]
+    },
+    "tech:autonomous-mobile-robots-5ee03d0c-82d8-4238-9656-91dfb30a0014": {
+      "level": 9,
+      "explainer": "autonomous-mobile-robots",
+      "explainer_text": {
+        "headline": "The robot maps its surroundings on board and finds a new way around what blocks it.",
+        "caption": "It can be deployed without floor modifications, so a factory or warehouse can be reconfigured quickly."
+      },
+      "description": [
+        "Autonomous mobile robots (AMRs) navigate complex environments without fixed infrastructure, unlike automated guided vehicles (AGVs). AGVs rely on magnetic strips, wires or reflective tape embedded in floors. AMRs instead use sensor arrays that include lidar, cameras and ultrasonic sensors, combined with simultaneous localization and mapping (SLAM). SLAM lets an AMR build and continuously update a map while it determines its own position. Onboard processing lets the robot identify obstacles, plan routes and adapt in real time to changes such as people or moved inventory. AMRs typically run under fleet management software that coordinates units, assigns tasks by priority and proximity, and optimizes traffic flow. Advanced implementations use machine learning to improve navigation efficiency over time. Typical tasks include goods-to-person picking, sorting, pallet transport and inventory auditing.",
+        "Logistics faces pressure from e-commerce growth, labour shortages and demand for faster fulfilment. Manufacturing and warehousing also face pressure to raise throughput as costs rise. AMRs deploy without floor modifications, and a warehouse can be reconfigured without reprogramming robot routes. They offer modular automation that scales up or down with demand, including redeployment for peak seasons. Workers can then focus on tasks that need judgment while the robots handle repetitive transport. AMRs are particularly effective in high-mix, low-volume manufacturing, where early adopters include automotive, electronics and pharma.",
+        "By 2026, AMRs had matured beyond pilots and become a standard consideration in warehouse modernization. Robots from different manufacturers can increasingly operate in the same facility through standardized communication protocols. Integration with warehouse management and enterprise resource planning systems is becoming closer, which improves inventory visibility and production scheduling. AMRs are becoming fundamental infrastructure in modern logistics, and AI promises greater coordination among multiple robots."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1985",
+          "event": "Chatila and Laumond proposed principles for a mobile robot to build a consistent world model and locate itself despite sensor uncertainty, choosing its own landmarks while exploring (HILARE robot).",
+          "confidence": "low",
+          "source": {
+            "url": "https://doi.org/10.1109/ROBOT.1985.1087373",
+            "title": "Position referencing and consistent world modeling for mobile robots"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1986",
+          "event": "Smith and Cheeseman published 'On the Representation and Estimation of Spatial Uncertainty', the seminal work behind SLAM for mobile robots that map and localize.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
+            "title": "Simultaneous localization and mapping"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1991",
+          "event": "Leonard and Durrant-Whyte reported simultaneous map building and localization for an autonomous mobile robot (IROS 1991).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
+            "title": "Simultaneous localization and mapping"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2007-09",
+          "event": "Giant Eagle received its first Seegrid vision-guided robotic truck, which navigates by its own camera map with no wires, tape or reflectors.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mmh.com/article/giant_eagle_makes_the_case_for_mobile_robots",
+            "title": "Giant Eagle makes the case for mobile robots"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2008-03",
+          "event": "Seegrid introduced the GT3 robotic tugger, which builds a 3D stereo-camera map and needs no wires, magnets or lasers; Daimler Trucks and GENCO (at a Sears site) reported operating it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mhlnews.com/archive/article/22041505/gt3",
+            "title": "GT3 (Seegrid announcement)"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2023",
+          "event": "ABI Research reports about 547,000 mobile robots shipped in 2023, with many suppliers (MiR, Omron, Otto, Zebra, Locus).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://abiresearch.com/press/mobile-robots-set-to-reach-28-million-shipments-by-2030-as-applications-expand-across-industries",
+            "title": "Mobile robots set to reach 2.8 million shipments by 2030"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Autonomous Mobile Robots: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Mobile Robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-017"
+        },
+        {
+          "year": 2024,
+          "statement": "Autonomous cobots—robots that work next to human workers— and other equipment are augmenting the warehouse and delivery spheres with safety and efficiency.",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Cobots for Warehousing and Delivery",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-677"
+        }
+      ]
+    },
+    "tech:autonomous-mobile-robots-amrs-0a148414-448a-4ce2-87c2-7eabd2ac54b2": {
+      "level": 9,
+      "explainer": "autonomous-mobile-robots",
+      "explainer_text": {
+        "headline": "The robot maps its surroundings on board and finds a new way around what blocks it.",
+        "caption": "It can be deployed without floor modifications, so a factory or warehouse can be reconfigured quickly."
+      },
+      "description": [
+        "Autonomous mobile robots (AMRs) navigate complex environments without fixed infrastructure, unlike automated guided vehicles (AGVs). AGVs rely on magnetic strips, wires or reflective tape embedded in floors. AMRs instead use sensor arrays that include lidar, cameras and ultrasonic sensors, combined with simultaneous localization and mapping (SLAM). SLAM lets an AMR build and continuously update a map while it determines its own position. Onboard processing lets the robot identify obstacles, plan routes and adapt in real time to changes such as people or moved inventory. AMRs typically run under fleet management software that coordinates units, assigns tasks by priority and proximity, and optimizes traffic flow. Advanced implementations use machine learning to improve navigation efficiency over time. Typical tasks include goods-to-person picking, sorting, pallet transport and inventory auditing.",
+        "Logistics faces pressure from e-commerce growth, labour shortages and demand for faster fulfilment. Manufacturing and warehousing also face pressure to raise throughput as costs rise. AMRs deploy without floor modifications, and a warehouse can be reconfigured without reprogramming robot routes. They offer modular automation that scales up or down with demand, including redeployment for peak seasons. Workers can then focus on tasks that need judgment while the robots handle repetitive transport. AMRs are particularly effective in high-mix, low-volume manufacturing, where early adopters include automotive, electronics and pharma.",
+        "By 2026, AMRs had matured beyond pilots and become a standard consideration in warehouse modernization. Robots from different manufacturers can increasingly operate in the same facility through standardized communication protocols. Integration with warehouse management and enterprise resource planning systems is becoming closer, which improves inventory visibility and production scheduling. AMRs are becoming fundamental infrastructure in modern logistics, and AI promises greater coordination among multiple robots."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1985",
+          "event": "Chatila and Laumond proposed principles for a mobile robot to build a consistent world model and locate itself despite sensor uncertainty, choosing its own landmarks while exploring (HILARE robot).",
+          "confidence": "low",
+          "source": {
+            "url": "https://doi.org/10.1109/ROBOT.1985.1087373",
+            "title": "Position referencing and consistent world modeling for mobile robots"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1986",
+          "event": "Smith and Cheeseman published 'On the Representation and Estimation of Spatial Uncertainty', the seminal work behind SLAM for mobile robots that map and localize.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
+            "title": "Simultaneous localization and mapping"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1991",
+          "event": "Leonard and Durrant-Whyte reported simultaneous map building and localization for an autonomous mobile robot (IROS 1991).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
+            "title": "Simultaneous localization and mapping"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2007-09",
+          "event": "Giant Eagle received its first Seegrid vision-guided robotic truck, which navigates by its own camera map with no wires, tape or reflectors.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mmh.com/article/giant_eagle_makes_the_case_for_mobile_robots",
+            "title": "Giant Eagle makes the case for mobile robots"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2008-03",
+          "event": "Seegrid introduced the GT3 robotic tugger, which builds a 3D stereo-camera map and needs no wires, magnets or lasers; Daimler Trucks and GENCO (at a Sears site) reported operating it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mhlnews.com/archive/article/22041505/gt3",
+            "title": "GT3 (Seegrid announcement)"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2023",
+          "event": "ABI Research reports about 547,000 mobile robots shipped in 2023, with many suppliers (MiR, Omron, Otto, Zebra, Locus).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://abiresearch.com/press/mobile-robots-set-to-reach-28-million-shipments-by-2030-as-applications-expand-across-industries",
+            "title": "Mobile robots set to reach 2.8 million shipments by 2030"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Autonomous Mobile Robots: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Mobile Robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-017"
+        },
+        {
+          "year": 2024,
+          "statement": "Autonomous cobots—robots that work next to human workers— and other equipment are augmenting the warehouse and delivery spheres with safety and efficiency.",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Cobots for Warehousing and Delivery",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-677"
+        }
+      ]
+    },
+    "tech:autonomous-inventory-scanning-drones-96e203d5-dd0b-4dc2-a5b2-64d0270195f8": {
+      "level": 9,
+      "explainer": "autonomous-inventory-scanning-drones",
+      "explainer_text": {
+        "headline": "A drone maps the warehouse, flies up to the shelves and reads what is stored there.",
+        "caption": "Stock can be checked near-continuously instead of in periodic batches, and misplaced items can be spotted."
+      },
+      "description": [
+        "Autonomous inventory scanning drones automate warehouse cycle counting using aerial robotics equipped with cameras, RFID readers, and navigation sensors. They employ SLAM algorithms for mapping and localization, enabling them to access high shelving and systematically scan inventory. This addresses the inefficiency and inaccuracy of manual counting methods in high-throughput distribution centers.",
+        "The technology offers a shift from periodic batch counting to near-continuous verification, significantly improving inventory accuracy and reducing labor costs. It is particularly valuable for high-value goods, perishables, and regulatory compliance. Drones can also identify misplaced items or safety hazards, feeding data into warehouse management systems.",
+        "Early commercial deployments in large distribution centers show accuracy improvements from 95-97% to over 99% while reducing labor hours. Integration with AI for predictive analytics is an emerging evolution, positioning drones as key components in autonomous warehouse operations."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2013-03-15",
+          "event": "Azure Sky Group filed a patent for a drone with an RFID reader that sends tag data and location to an inventory management system.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US8989922B2/en",
+            "title": "Modular drone and methods for use (US8989922B2)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2013",
+          "event": "University of Nebraska-Lincoln presented a micro-aerial vehicle on an Ascending Technologies Pelican quadrotor. It maps the floor, plans its path and scans passive RFID tags for indoor inventorying, using only onboard sensing and processing.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://digitalcommons.unl.edu/electricalengineeringfacpub/300",
+            "title": "Automated Indoor RFID Inventorying using a Self-Guided Micro-Aerial Vehicle"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-07",
+          "event": "Hardis Group began real-conditions tests of its Eyesee autonomous inventory drone prototype (built with Squadrone System) in FM Logistic's Satolas warehouse; FM Logistic's business teams were to test it from September 2016.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.eyesee-drone.com/inventory-taking-drone-hardis-group-launches-real-life-prototype-testing-phase/",
+            "title": "Inventory-taking drone: Hardis Group launches real-life prototype testing phase"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2026-06",
+          "event": "Several suppliers run autonomous inventory drones for named customers: Gather AI at Geodis, Verity at Scholl and DSV, Corvus Robotics at Dermalogica (52 scans a year). Maersk, UPS and IKEA deployments with Verity were reported in 2023 and 2024.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.techtarget.com/ai/feature/Autonomous-warehouse-drones-streamline-inventory-control",
+            "title": "Autonomous warehouse drones streamline inventory control"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2015,
+          "statement": "Deloitte predicts that in 2015, the active base of non-military drones costing $200 or more should exceed one million units for the first time.",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2015-002"
+        },
+        {
+          "year": 2015,
+          "statement": "Drones",
+          "verdict": "recycled",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-059"
+        },
+        {
+          "year": 2020,
+          "statement": "Drones",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-182"
+        },
+        {
+          "year": 2021,
+          "statement": "Drones have seen unprecedented market growth and rapid adoption across various industries, thanks to lower costs, easier manufacturing, and their effectiveness in a wide range of use cases.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-369"
+        },
+        {
+          "year": 2022,
+          "statement": "The global drone market continues to see unprecedented rise, and is expected to grow from a $15 billion market in 2020 to more than $90 billion by 2030, bolstered by its wide-ranging applications in defense, public safety, agriculture, weather monitoring, and enterprises.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-364"
+        },
+        {
+          "year": 2023,
+          "statement": "Airborne and seaborne drones can monitor previously inaccessible areas to obtain data to feed into forecasting models.",
+          "verdict": "faded",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-666"
+        }
+      ]
+    },
+    "tech:autonomous-delivery-robots-600c6569-2e88-4c5b-90b5-b4ac0cb35f0e": {
+      "level": 9,
+      "explainer": "last-mile-delivery-droids",
+      "explainer_text": {
+        "headline": "A sidewalk robot senses its own way and carries the delivery at walking speed.",
+        "caption": "A single package no longer needs a conventional van, which means less traffic, less parking trouble and lower emissions."
+      },
+      "description": [
+        "Meituan, Neolix, and Idriverplus are deploying sidewalk and road-going delivery robots for food, packages, and groceries. By mid-2025, over 100 Chinese cities had opened roads to these vehicles, often before formal regulations were established. This approach allowed companies to gather real-world data to inform subsequent rules, with Meituan logging over 500,000 kilometers of autonomous delivery before national guidelines were issued.",
+        "The primary business case lies in 'last-mile' delivery within dense urban areas. These locations often face rising labor costs and traffic congestion that slow down human delivery services. The robots typically operate on sidewalks at speeds of 5-15 km/h, handling deliveries within a 3 km radius of a merchant. While adoption is significant in China, widespread international deployment is still developing."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2008-09",
+          "event": "Tsukuba Challenge 2007 teams ran robots autonomously for 1 km on outdoor pedestrian paths among real pedestrians and bicycles. Paper presented at IROS 2008.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1109/IROS.2008.4650584",
+            "title": "1Km autonomous robot navigation on outdoor pedestrian paths \"running the Tsukuba challenge 2007\""
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2014-08",
+          "event": "Starship Technologies built its first delivery-robot prototype in Tallinn.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.starship.xyz/about/",
+            "title": "About Starship Technologies"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2015",
+          "event": "Starship's robot '6C' was stealth-launched and drive-tested in European cities.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.starship.xyz/about/",
+            "title": "About Starship Technologies"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2015-11-05",
+          "event": "Starship publicly unveiled its six-wheeled delivery robot. It has camera and radar navigation, a 40 lb payload and remote-operator takeover. Pilots were announced for 2016.",
+          "confidence": "high",
+          "source": {
+            "url": "https://techcrunch.com/?p=1233695",
+            "title": "Starship Technologies unveils delivery robot (TechCrunch, 2015-11-05)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-07",
+          "event": "Starship began a pilot in London, Düsseldorf and Bern with Just Eat, Pronto, Metro Group and Hermes. It used real orders from paying customers, and robots were accompanied or remotely piloted.",
+          "confidence": "high",
+          "source": {
+            "url": "https://techcrunch.com/2016/07/06/self-driving-delivery-bots-europe/",
+            "title": "Self-driving delivery robots could soon be common sights in European cities"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-10-31",
+          "event": "Starship launched a paid commercial package delivery service in Milton Keynes at £7.99 per month. It followed the Co-op Monkston paid trial from April 2018, with a £1 delivery fee.",
+          "confidence": "high",
+          "source": {
+            "url": "https://venturebeat.com/business/starship-technologies-launches-commercial-package-delivery-service-using-autonomous-robots",
+            "title": "Starship Technologies launches commercial package delivery service using autonomous robots"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-10",
+          "event": "Starship reported 9.6M deliveries in 2025 across 270 locations, and the Serve Robotics fleet passed 1,000 third-generation robots. Several suppliers run at scale.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.starship.xyz/about/",
+            "title": "About Starship Technologies"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Autonomous Last Mile Logistics",
+          "verdict": "persisted",
+          "about": {
+            "title": "Autonomous Last Mile Logistics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-142"
+        },
+        {
+          "year": 2020,
+          "statement": "The first truly autonomous vehicles won’t be transporting humans, but rather goods like pizza.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Autonomous Last Mile Logistics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-202"
+        },
+        {
+          "year": 2021,
+          "statement": "Autonomous delivery is becoming more common, driven in part by an increased desire for contactless interactions brought about by the pandemic.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Autonomous Last Mile Delivery",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-373"
+        },
+        {
+          "year": 2022,
+          "statement": "During the pandemic, the desire for quick and contactless deliveries steadily rose, and there is little reason to think this desire will change.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Autonomous Last Mile Delivery",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-372"
+        },
+        {
+          "year": 2023,
+          "statement": "Last-Mile Delivery",
+          "verdict": "persisted",
+          "about": {
+            "title": "Last-Mile Delivery",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-398"
+        },
+        {
+          "year": 2024,
+          "statement": "Delivery robots and drones are significantly altering the logistics paradigm for last-mile delivery.",
+          "verdict": null,
+          "about": {
+            "title": "Last-Mile Delivery",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-423"
+        },
+        {
+          "year": 2025,
+          "statement": "The last-mile delivery sector is rapidly evolving as robots, drones, and autonomous vehicles become integral to logistics networks.",
+          "verdict": null,
+          "about": {
+            "title": "Last-Mile Delivery",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-413"
+        }
+      ]
+    },
+    "tech:data-governance-for-defense-ai-5aab9a9f-1d8f-4177-ad65-1f604dd40781": {
+      "level": 3,
+      "explainer": "data-governance-for-defense-ai",
+      "explainer_text": {
+        "headline": "Defense training data passes through redaction, bias checks and access controls with its origin on record.",
+        "caption": "The training set keeps a chain of custody, which supports accountability for the military AI built on it."
+      },
+      "description": [
+        "Defense artificial intelligence systems require robust data governance to ensure training data adheres to legal, ethical, and security standards. This involves frameworks and technical pipelines for lawful, representative, and secure datasets, crucial for operational success and international law compliance. Unlike commercial AI, defense applications must manage classified information, coalition data-sharing agreements, and international humanitarian law. Technical mechanisms include automated redaction, provenance tracking, and bias detection calibrated for military contexts.",
+        "The sector's unique challenges, such as life-or-death scenarios where bias can have severe consequences, necessitate these governance systems. Traditional commercial approaches are insufficient due to classified intelligence and adversarial data. Governance addresses this through clear chains of custody, multi-tiered access controls, and standardized curation protocols. It also enables interoperability among allies by establishing common standards for data formatting and labeling, while maintaining sovereign control.",
+        "Current implementations are largely within classified programs, with growing adoption across NATO allies. Early integration is seen in intelligence analysis and autonomous navigation systems, particularly for target recognition. Research indicates a trend towards more sophisticated, context-aware architectures, shaping the future development and accountability of military AI."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2020-02-24",
+          "event": "US DoD adopted five AI ethical principles. The Traceable principle requires transparent and auditable methodologies, data sources and design procedures for defense AI.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.army.mil/article/233690/dod_adopts_5_principles_of_artificial_intelligence_ethics",
+            "title": "DOD adopts 5 principles of artificial intelligence ethics"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2020-10-08",
+          "event": "US DoD released its first enterprise-wide Data Strategy. It names a chief data officer council as governance authority and ties AI adoption to trusted, governed data, with a section on AI training data as an asset.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://nextgov.com/analytics-data/2020/10/dod-unveils-first-enterprisewide-data-strategy/169112",
+            "title": "DOD unveils first enterprisewide data strategy"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2021-05",
+          "event": "DAIS ITA researchers (sponsored by US Army Research Laboratory and UK MoD) published an implemented system that records ML training-data contributions in a verifiable bill of materials and uses a web tool, the AI Scrutineer, to flag biased or discredited datasets.",
+          "confidence": "low",
+          "source": {
+            "url": "https://dais-legacy.org/doc-8033/",
+            "title": "Providing Assurance and Scrutability on Shared Data and Machine Learning Models with Verifiable Credentials"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "By 2022, 65% of Enterprises Will Task CIOs to Transform and Modernize Governance Policies to Seize the Opportunities and Confront New Risks Posed by AI, ML, and Data Privacy and Ethics",
+          "verdict": null,
+          "about": {
+            "title": "AI and data governance",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/idc-futurescape-2018-013"
         }
       ]
     }
