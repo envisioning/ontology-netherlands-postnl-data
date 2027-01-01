@@ -5689,6 +5689,8 @@
         "caption": "City management can move from reacting toward predicting problems, though widespread adoption is still developing."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "A smart city network links sensors and city systems through fiber, cellular connections and protocols for connected devices. Readings on traffic, energy use or air quality flow to shared platforms, while some processing happens near the sensors. Common protocols and open programming interfaces let old and new systems read each other's data.",
         "Such a network lets departments that otherwise work separately respond together, for example by rerouting traffic and public transport during an emergency. The limit is interoperability: a system that cannot exchange data with the others stays outside the shared picture."
       ],
@@ -5745,6 +5747,8 @@
         "caption": "It can be deployed without floor modifications, so a factory or warehouse can be reconfigured quickly."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers.",
         "An autonomous mobile robot reads its surroundings with lidar (laser ranging), cameras and ultrasonic sensors. A method called simultaneous localization and mapping builds and updates a map while working out the robot's position on it. Onboard computers plan routes around people and moved stock, and fleet software assigns tasks and manages traffic.",
         "The robots carry pallets, bring goods to pickers and check inventory, leaving judgment tasks to workers. Automated guided vehicles follow strips or wires in the floor, but these robots let a site change layout without altering the floor."
       ],
@@ -5861,6 +5865,8 @@
         "caption": "Software coordinates storage, transport and picking around the clock, though current sites often keep a small crew for exceptions and maintenance."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Automated storage and retrieval systems hold goods in dense racks and fetch them on request. Autonomous mobile robots carry the goods between stations, using sensors and maps of the building to navigate, and robotic arms pick individual items. AI software coordinates these machines and adjusts their tasks as live data about orders and inventory arrives.",
         "Such a site, often called a dark warehouse, is meant to fill orders around the clock and fit more stock into less floor space. Goods travel to the picking point, so nobody has to walk the aisles to collect them."
       ],
@@ -5947,6 +5953,8 @@
         "caption": "Stock can be checked near-continuously instead of in periodic batches, and misplaced items can be spotted."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "Each drone carries cameras, a radio tag reader and navigation sensors. A method called SLAM builds a map of the warehouse while tracking the drone's position on it. The drone flies along high shelving, reads what is stored there and passes the data to the warehouse management system.",
         "These drones are for cycle counting, the routine checking of stock against records. They allow near-continuous verification instead of periodic manual batches, and can also spot misplaced items or safety hazards."
       ],
@@ -6073,6 +6081,8 @@
         "caption": "A response matched to each threat, such as net capture, helps limit collateral damage and spare authorized drones."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Fiction, Dependencies.",
         "A counter-swarm system combines radar, optical, acoustic and radio-frequency sensors to build a profile of each threat. Software analyzes flight patterns and communication signals to separate hostile drones from authorized ones. Interceptor drones then engage the targets with projectiles, nets, electromagnetic pulses or directed energy.",
         "The job is to protect bases, ships and critical infrastructure from attackers who use many low-cost drones to overwhelm conventional air defenses. Identification is the built-in difficulty, because commercial, hobbyist and hostile drones can share the same airspace."
       ],
@@ -6159,6 +6169,8 @@
         "caption": "Satellite imagery, intelligence and logistics feed one picture, and each course of action is tested against a simulated adversary, then ranked by success odds and resource needs."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage: 80,000 users in the United States.",
+        "No record yet: Cost, Dependencies.",
         "Satellite imagery, intelligence and logistics data feed the system, which merges them into a single view of the operation. Neural networks trained on historical data and wargames propose plans and rank them by likelihood of success and resource needs. In automated red-teaming, an AI plays the adversary and probes those plans for weaknesses.",
         "The system is for planning missions and supply when there is more information than a human staff can process. It joins data that otherwise sits in separate silos, and recalculates options as battlefield conditions change."
       ],
@@ -6223,6 +6235,8 @@
         "caption": "Auditors can trace each tonne from issuance to retirement."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots: 3 approved dMRV pilot projects.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A verification layer gathers data from business software, field sensors, drone images and satellite feeds. Each measurement is logged with a cryptographic signature, and AI checks look for anomalies and double counting. Smart contracts or tamper-proof registries then record who held each credit or certificate.",
         "Auditors use the record to trace each tonne of carbon from issuance to retirement. The system serves carbon projects, corporate emissions claims and national greenhouse gas inventories, and replaces much of the manual work of compiling evidence."
       ],
@@ -6299,6 +6313,8 @@
         "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors, cameras, connected vehicles, mobile devices and transit systems feed the twin with readings on traffic and movement. Data fusion combines these streams into one continuously updated model of the network. Predictive algorithms and machine learning then forecast traffic patterns, find likely bottlenecks and model how an incident spreads from one road to others.",
         "Transport authorities use the model to try a new signal timing or road layout virtually and to plan responses to major events. Unlike traffic management that reacts after congestion forms, it lets operators act on a predicted problem."
       ],
@@ -6385,6 +6401,8 @@
         "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
       },
       "description": [
+        "It works in real use, and it is the standard choice in the United States.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A demand-responsive service takes trip requests, typically through a mobile app, and gives each rider a pickup time and a virtual stop. Routing software weighs requests, vehicle locations and traffic, then adjusts each vehicle's path as demand changes. People heading in similar directions share a vehicle.",
         "This kind of transit serves suburban, rural and off-peak travel, where scattered starting points and destinations would force awkward transfers between fixed routes."
       ],
@@ -6439,6 +6457,8 @@
         "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Barriers, Dependencies.",
         "Each autonomous bus or shuttle senses its surroundings with LiDAR, radar and cameras, and uses GPS to locate itself. AI software reads these signals and steers the vehicle along its route. It can run in a dedicated bus corridor or share the road with other traffic.",
         "The aim is to run service without a driver in each vehicle. That makes smaller shuttles, more frequent trips and longer operating hours easier to offer. Mixed traffic is the hard case, because the software must cope with road users who behave unpredictably."
       ],
@@ -6515,6 +6535,8 @@
         "caption": "Each new reading revises the forecast, which helps utilities decide which power plants to run."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The forecasting model, typically a deep neural network, takes in past demand, weather, consumer behavior, the layout of the grid and live sensor readings. It learns how these factors combine, including effects that do not rise in a straight line. Its output is the expected load over several time spans, revised as new readings arrive.",
         "Grid operators and utilities use the forecasts to decide which power plants to run and when to ask customers to use less. Unlike methods built on historical averages and simple statistics, the model can follow many interacting causes of demand at once."
       ],
@@ -6599,6 +6621,8 @@
         "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 4.8% of full container terminal facilities worldwide.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A terminal operating system plans and directs each container move from the ship to a chosen slot in the stack. Automated cranes lift the boxes, and driverless vehicles carry them between quay and yard. Sensors, computer vision and machine learning help place containers, adjust the work and predict when equipment needs maintenance.",
         "Automated terminals are for moving more containers and cutting the time ships spend at berth. Unlike manual operations, the machines can work continuously without shift changes, and the software can assign berths ahead of a ship's arrival."
       ],
@@ -6685,6 +6709,8 @@
         "caption": "An organization can line up another source or position inventory ahead of a disruption, instead of reacting after it."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Dependencies.",
         "The system gathers news feeds, satellite imagery and official filings, then uses machine learning and language processing to detect early warning signs. It runs many simulated shocks through a model of the organization's own supply network. The results show which dependencies leave that network exposed.",
         "Its job is to give an organization room to act before a disruption arrives. Planners can line up another source or position inventory in advance, where the usual approach reacts after supplies are already hit."
       ],
@@ -6719,6 +6745,8 @@
         "caption": "Shippers get instant quotes, and smart contracts automate booking, payment and documents."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "A freight marketplace pools the loads that shippers post with the capacity that carriers offer. Its algorithm pairs them by route, timing and cargo details, and quotes a rate that follows supply and demand. Smart contracts, which are programs that carry out agreed terms, then automate booking, payment and documents.",
         "The job is to find capacity and show prices quickly, without a traditional broker arranging each shipment. Smaller carriers can reach more customers this way and spend less effort on paperwork."
       ],
@@ -6783,6 +6811,8 @@
         "caption": "Teams can focus on the critical exceptions, which speeds up resolution and reduces costly delays."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "A control tower collects data from transport, warehouse and business software, and from sensors on the goods and vehicles. It combines these feeds into one picture across carriers and modes of transport. Using past data and outside factors, it predicts arrival times and marks shipments that are likely to be disrupted.",
         "Logistics teams use the flags to act on exceptions before a delay spreads, for example by rerouting a shipment or moving inventory. This replaces checking separate systems one by one and reacting after something has gone wrong."
       ],
@@ -6837,6 +6867,8 @@
         "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A supply chain digital twin draws data from connected sensors and from business software that manages resources, warehouses and transport. That data keeps a model of the network, from raw materials to retail, in step with operations. Planners can then change conditions in the model, such as closing a port, and study the effects.",
         "Teams use the model to test disruptions and sourcing choices in advance and to find single points of failure. Departments also gain a shared view of the network. Full visibility is limited by the difficulty of connecting data across many separate partners."
       ],
@@ -6983,6 +7015,8 @@
         "caption": "Subtle correlations that human operators miss can surface before a threat escalates."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Adoption, Dependencies.",
         "Threat detection models take in streams from radar, radio receivers, network traffic and behavioral records. Deep learning establishes what normal activity looks like and flags departures that suggest hostile intent. Processors near the sensors analyze data in real time, and a central fusion engine links findings from different domains.",
         "The system keeps constant watch for defense and for the protection of critical infrastructure. By correlating cyber, electronic and physical signals, it can reveal subtle connections that human operators monitoring each source would miss."
       ],
@@ -7079,6 +7113,8 @@
         "caption": "Emissions factors convert fuel, power and supplier records into a ledger with an audit-ready trail for regulatory reporting."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 66.7% of global corporate market capitalization.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A carbon accounting platform collects utility bills, fuel purchases, supplier spending and meter readings from business systems. It multiplies these activity records by emissions factors, which state how much gas a unit of each activity releases. Suppliers can add their own measurements through surveys or data links. The results go into a ledger that auditors can trace back to the source records.",
         "Companies use the ledger to report emissions, plan reductions and test how an efficiency project or material swap affects their targets. A figure built from a generic factor is an estimate, so it can miss how a particular supplier actually produces."
       ],
@@ -7155,6 +7191,8 @@
         "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Cameras, sensors and vehicle location data show which stretches of curb are occupied. Computer vision detects and classifies vehicles, while machine learning predicts demand. The platform then sets the use or price of each space, takes reservations through mobile apps and alerts enforcement officers to violations.",
         "The aim is to reduce double parking, blocked bike lanes and other conflicts at the roadside. Painted zones and fixed signs keep the same rules, whereas a digital curb can favor loading, passenger pickup or vehicle charging at different times."
       ],
@@ -7221,6 +7259,8 @@
         "caption": "In South Korea, more than 45 million citizens use it for online services, from tax filing to property transactions."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A citizen or business signs in to a web or mobile portal with a digital ID and files a request. A secure data-exchange layer lets agencies share records, so people give the same information only once. Payment systems can collect fees and send benefits directly.",
         "These services take the place of paper forms and separate office visits for tasks such as filing taxes, registering civil events or claiming benefits. An online channel by its nature shuts out people who cannot get or use a connection, so they need an offline alternative."
       ],
@@ -7297,6 +7337,8 @@
         "caption": "It takes more when renewable power is abundant and eases off when supply is short, which helps stabilise the grid."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Control systems watch grid frequency, voltage and price signals and adjust production automatically. An aluminum smelter can briefly reduce the current to its electrolytic cells. A data center can move computing work to another time or place, or change how it runs its cooling.",
         "Flexible demand helps balance a grid with much wind and solar power, using more when supply is plentiful and less when it is short. The limit is the process itself: a plant can only shift as far and as long as its equipment and output allow."
       ],
@@ -7323,7 +7365,7 @@
         },
         {
           "level": 5,
-          "reached_on": "2005-07-28",
+          "reached_on": "2006",
           "event": "The EU CRISP project field test used PowerMatcher to steer flexible local installations and cut the imbalance of a portfolio with a wind farm by over 40%.",
           "confidence": "medium",
           "source": {
@@ -7363,6 +7405,8 @@
         "caption": "It weighs cost, time and emissions together, so a disruption such as port congestion can send a shipment a different way."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "The solver takes in carrier capacity, delivery windows, customs, fuel costs and carbon intensity. Its algorithms compare many combinations of road, rail, sea and air legs and pick routes that balance cost, time and emissions. Live data from vehicle positioning, ports and weather services lets it replan a shipment while it is under way.",
         "Shippers and logistics planners can use it to find routes that planning one transport mode at a time misses. A disruption such as port congestion or a strike can then send cargo a different way."
       ],
@@ -7449,6 +7493,9 @@
         "caption": "The aim is fuller vehicles and fewer empty miles, though the concept is still at the stage of research and pilots."
       },
       "description": [
+        "Its parts work together in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Goods go into π-containers, stackable units that nest together and carry sensors for tracking. Open protocols and shared digital platforms choose each route and manage handoffs between independent providers. A container moves between trucks, trains, ships and hubs without being unpacked, and any certified carrier can handle it.",
         "The network is meant to fill vehicles better, cut empty return trips and shift more freight to rail and water. Its design depends on competing carriers sharing data, infrastructure and rules, so one company cannot build it alone."
       ],
@@ -7493,6 +7540,8 @@
         "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A supply chain digital twin draws data from connected sensors and from business software that manages resources, warehouses and transport. That data keeps a model of the network, from raw materials to retail, in step with operations. Planners can then change conditions in the model, such as closing a port, and study the effects.",
         "Teams use the model to test disruptions and sourcing choices in advance and to find single points of failure. Departments also gain a shared view of the network. Full visibility is limited by the difficulty of connecting data across many separate partners."
       ],
@@ -7634,6 +7683,8 @@
     "tech:two-dimensional-barcodes-43803364-9183-4994-8510-a259d1c19361": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A two-dimensional barcode holds data both across and down its grid. The camera finds fixed markers in the symbol, straightens the image and decodes the cells into text or a link. Error correction recovers the content even when part of the code is stained or missing.",
         "Such codes carry payments, tickets, product links and parts tracking, holding data in two directions where an ordinary barcode uses one. A person cannot read the content by looking at the symbol, so a malicious code can send someone to a harmful website."
       ],
@@ -7695,6 +7746,9 @@
         "caption": "The aim is fuller vehicles and fewer empty miles, though the concept is still at the stage of research and pilots."
       },
       "description": [
+        "Its parts work together in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Goods go into π-containers, stackable units that nest together and carry sensors for tracking. Open protocols and shared digital platforms choose each route and manage handoffs between independent providers. A container moves between trucks, trains, ships and hubs without being unpacked, and any certified carrier can handle it.",
         "The network is meant to fill vehicles better, cut empty return trips and shift more freight to rail and water. Its design depends on competing carriers sharing data, infrastructure and rules, so one company cannot build it alone."
       ],
@@ -7739,6 +7793,8 @@
         "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A supply chain digital twin draws data from connected sensors and from business software that manages resources, warehouses and transport. That data keeps a model of the network, from raw materials to retail, in step with operations. Planners can then change conditions in the model, such as closing a port, and study the effects.",
         "Teams use the model to test disruptions and sourcing choices in advance and to find single points of failure. Departments also gain a shared view of the network. Full visibility is limited by the difficulty of connecting data across many separate partners."
       ],
@@ -7885,6 +7941,8 @@
         "caption": "It can be deployed without floor modifications, so a factory or warehouse can be reconfigured quickly."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers.",
         "An autonomous mobile robot reads its surroundings with lidar (laser ranging), cameras and ultrasonic sensors. A method called simultaneous localization and mapping builds and updates a map while working out the robot's position on it. Onboard computers plan routes around people and moved stock, and fleet software assigns tasks and manages traffic.",
         "The robots carry pallets, bring goods to pickers and check inventory, leaving judgment tasks to workers. Automated guided vehicles follow strips or wires in the floor, but these robots let a site change layout without altering the floor."
       ],
@@ -8001,6 +8059,8 @@
         "caption": "Local solar, wind and battery storage can keep essential services such as hospitals and data centers powered."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage.",
+        "No record yet: Fiction, Dependencies.",
         "The microgrid's controller monitors local sources such as solar panels, wind turbines or fuel cells, together with batteries and electricity demand. It decides where power goes and keeps voltage and frequency stable with little human input. When the main grid is disturbed, the controller disconnects from it, a step called islanding, and supplies the local loads alone.",
         "Such a network keeps sites like hospitals, data centers, military bases and remote towns powered through outages. While connected, it can also lower energy bills and help balance the wider grid, unlike backup equipment that only waits for a failure."
       ],
@@ -8067,6 +8127,8 @@
         "caption": "A more accurate forecast lets safety stock be set more precisely, reducing both stockouts and excess inventory."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Demand forecasting models take in past sales, promotions, weather and social media sentiment. They find patterns in these signals and predict demand over different time spans and levels of detail. The forecast then sets safety stock, the buffer held against surprises, and can move stock between warehouses and stores.",
         "The job is to avoid empty shelves while tying up less money in unsold goods. Unlike traditional forecasting, the models weigh many kinds of signals together, which helps when demand swings sharply."
       ],
