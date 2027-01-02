@@ -5754,33 +5754,13 @@
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1985",
-          "event": "Chatila and Laumond proposed principles for a mobile robot to build a consistent world model and locate itself despite sensor uncertainty, choosing its own landmarks while exploring (HILARE robot).",
+          "level": 3,
+          "reached_on": "1969",
+          "event": "SRI published a film of experiments with Shakey, a mobile robot that carried a TV camera and other sensors and planned its own actions.",
           "confidence": "low",
           "source": {
-            "url": "https://doi.org/10.1109/ROBOT.1985.1087373",
-            "title": "Position referencing and consistent world modeling for mobile robots"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1986",
-          "event": "Smith and Cheeseman published 'On the Representation and Estimation of Spatial Uncertainty', the seminal work behind SLAM for mobile robots that map and localize.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1991",
-          "event": "Leonard and Durrant-Whyte reported simultaneous map building and localization for an autonomous mobile robot (IROS 1991).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
+            "url": "https://en.wikipedia.org/wiki/Shakey_the_robot",
+            "title": "Shakey the robot"
           }
         },
         {
@@ -6081,8 +6061,8 @@
         "caption": "A response matched to each threat, such as net capture, helps limit collateral damage and spare authorized drones."
       },
       "description": [
-        "It works in real use, but commercial use is at an early stage.",
-        "No record yet: Fiction, Dependencies.",
+        "It works in real use.",
+        "No record yet: Adoption, Fiction, Dependencies.",
         "A counter-swarm system combines radar, optical, acoustic and radio-frequency sensors to build a profile of each threat. Software analyzes flight patterns and communication signals to separate hostile drones from authorized ones. Interceptor drones then engage the targets with projectiles, nets, electromagnetic pulses or directed energy.",
         "The job is to protect bases, ships and critical infrastructure from attackers who use many low-cost drones to overwhelm conventional air defenses. Identification is the built-in difficulty, because commercial, hobbyist and hostile drones can share the same airspace."
       ],
@@ -6176,33 +6156,13 @@
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1999",
-          "event": "Paul Cohen (Univ. of Massachusetts) surveyed DARPA/AFRL work (HPKB, CoABS, Capture the Flag) on giving computers a deep understanding of courses of action, so they could serve as command-and-control assistants.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.aiai.ed.ac.uk/project/ksco/ksco-1999/HTML/41-cohen/tsld001.htm",
-            "title": "Deep Understanding of Courses of Action"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2007-07",
-          "event": "DARPA issued the Deep Green solicitation for a battle command decision support system (Commander's Associate, Blitzkrieg, Crystal Ball) that projects the effects of plans and rates outcomes by utility and flexibility.",
+          "level": 3,
+          "reached_on": "1998",
+          "event": "Researchers described FOX-GA, a tool that uses a genetic algorithm to generate and evaluate battlefield courses of action for military planners, and reported very promising initial evaluations with domain experts.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.nextgov.com/people/2007/07/darpa-wants-better-decision-making-on-battlefield/231458",
-            "title": "DARPA wants better decision-making on battlefield"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2010-09-29",
-          "event": "Moffat and Fellows published an exploratory research implementation that used game theory and genetic algorithms to emulate higher-level military command planning in a closed-form conflict simulation.",
-          "confidence": "low",
-          "source": {
-            "url": "https://search.emarefa.net/en/detail/BIM-491678-using-genetic-algorithms-to-represent-higher-level-planning-",
-            "title": "Using Genetic Algorithms to Represent Higher-Level Planning in Simulation Models of Conflict"
+            "url": "https://aaai.org/?p=85878",
+            "title": "FOX-GA: A Planning Support Tool for Assisting Military Planners in a Dynamic and Uncertain Environment"
           }
         },
         {
@@ -6505,12 +6465,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2016-05",
-          "event": "Navya's Arma driverless shuttle was sold to and used by a customer: EDF replaced a diesel bus with an Arma at the Civaux nuclear plant, and the Arma was offered for sale.",
-          "confidence": "medium",
+          "reached_on": "2014-01-06",
+          "event": "Induct launched Navia, an electric driverless shuttle, in the United States and announced it as commercially available.",
+          "confidence": "high",
           "source": {
-            "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
-            "title": "First Autonomous Electric Vehicle Hits The Road"
+            "url": "https://prnewswire.com/news-releases/induct-launches-navia-the-first-100-percent-electric-self-driving-shuttle-in-the-us-238980311.html",
+            "title": "Induct launches Navia, the first 100 percent electric self-driving shuttle in the US"
           }
         }
       ],
@@ -7062,33 +7022,13 @@
           }
         },
         {
-          "level": 6,
-          "reached_on": "2015",
-          "event": "The Dstl-funded SAPIENT system of autonomous sensors and a fusion module was demonstrated in realistic base protection scenarios with live sensors and targets, assessing threats without human control.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.gov.uk/government/news/plug-and-play-autonomous-sensors",
-            "title": "Plug and play autonomous sensors"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-03",
-          "event": "Anduril ran Lattice AI sensor towers in a pilot with DHS and a local Border Patrol office; the AI detected people and sent real-time alerts to CBP agents. The Texas test ran from March 2018, with a San Diego pilot in early 2018.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://techcrunch.com/2018/06/11/anduril-lattice-sentry-palmer-luckey",
-            "title": "Palmer Luckey's defense company Anduril is already leading to arrests at the southern border"
-          }
-        },
-        {
           "level": 8,
-          "reached_on": "2020-09",
-          "event": "US Customs and Border Protection paid Anduril $36 million for AI-powered autonomous surveillance towers that detect people crossing the border and alert agents.",
+          "reached_on": "2009",
+          "event": "BRS Labs of Houston, maker of AISight software that watches camera feeds, learns behaviour patterns and flags unusual activity, had a contract base of $10 million in 2009, the company later reported.",
           "confidence": "medium",
           "source": {
-            "url": "https://techcrunch.com/2020/09/10/anduril-cbp-ghost-2020/",
-            "title": "Anduril wins CBP contract for autonomous surveillance towers"
+            "url": "https://www.securityinfowatch.com/video-surveillance/press-release/10484775/giant-gray-formerly-brs-labs-brs-labs-sees-exponential-growth-in-2010-first-quarter-of-2011",
+            "title": "BRS Labs sees 'exponential growth' in 2010, first quarter of 2011"
           }
         }
       ],
@@ -7423,12 +7363,12 @@
         },
         {
           "level": 3,
-          "reached_on": "1986-06",
-          "event": "Crainic and Rousseau published a multicommodity, multimode freight network optimization framework, solved by decomposition and column generation, with experimental results on a rail application.",
+          "reached_on": "1968-09",
+          "event": "Roberts, Kresge and Meyer of the Harvard Transport Research Program reported a computer model that routed commodities over a multimodal transport network along minimum perceived-cost paths, applied to Colombia.",
           "confidence": "medium",
           "source": {
-            "url": "https://ideas.repec.org/a/eee/transb/v20y1986i3p225-242.html",
-            "title": "Multicommodity, multimode freight transportation: A general modeling and algorithmic framework for the service network design problem"
+            "url": "https://documents1.worldbank.org/curated/en/239341468741362674/txt/multi0page.txt",
+            "title": "Transport Network Model (World Bank Economics Department Working Paper No. 61, based on Chapter 4 of the Harvard report of September 1968)"
           }
         },
         {
@@ -7690,6 +7630,16 @@
       ],
       "history": [
         {
+          "level": 1,
+          "reached_on": "1965-12-23",
+          "event": "A US patent filing by Charecogn Systems described encoding information as patterns of binary areas arranged in rows and columns, to be read by a code reading system.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US3453419A/en",
+            "title": "US3453419A - Code reading system"
+          }
+        },
+        {
           "level": 2,
           "reached_on": "1979-08-01",
           "event": "NCR filed a patent for a machine-readable matrix code of dots laid out in two directions to hold high-density data; it reports no experiment.",
@@ -7697,6 +7647,36 @@
           "source": {
             "url": "https://patents.google.com/patent/US4263504A/en",
             "title": "US4263504A - High density matrix code"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1985-10",
+          "event": "BYTE magazine printed Cauzin Softstrip two-dimensional data strips as a printing experiment, ahead of the format's public introduction at COMDEX.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Cauzin_Softstrip",
+            "title": "Cauzin Softstrip"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1986-03",
+          "event": "AVS delivered to Veritec an experimental system of camera, frame grabber and software that captured and decoded VeriCode two-dimensional symbols held in a fixed alignment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_06-cv-01040/pdf/USCOURTS-mnd-0_06-cv-01040-3.pdf",
+            "title": "Cognex Corporation v. VCode Holdings, order on summary judgment (D. Minn.)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1987-07",
+          "event": "Veritec installed a system for Norton & Wright that read VeriCode two-dimensional symbols to identify and track lottery sheets during printing.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_06-cv-01040/pdf/USCOURTS-mnd-0_06-cv-01040-3.pdf",
+            "title": "Cognex Corporation v. VCode Holdings, order on summary judgment (D. Minn.)"
           }
         },
         {
@@ -7948,33 +7928,13 @@
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1985",
-          "event": "Chatila and Laumond proposed principles for a mobile robot to build a consistent world model and locate itself despite sensor uncertainty, choosing its own landmarks while exploring (HILARE robot).",
+          "level": 3,
+          "reached_on": "1969",
+          "event": "SRI published a film of experiments with Shakey, a mobile robot that carried a TV camera and other sensors and planned its own actions.",
           "confidence": "low",
           "source": {
-            "url": "https://doi.org/10.1109/ROBOT.1985.1087373",
-            "title": "Position referencing and consistent world modeling for mobile robots"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1986",
-          "event": "Smith and Cheeseman published 'On the Representation and Estimation of Spatial Uncertainty', the seminal work behind SLAM for mobile robots that map and localize.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1991",
-          "event": "Leonard and Durrant-Whyte reported simultaneous map building and localization for an autonomous mobile robot (IROS 1991).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
+            "url": "https://en.wikipedia.org/wiki/Shakey_the_robot",
+            "title": "Shakey the robot"
           }
         },
         {
@@ -8051,6 +8011,74 @@
         }
       ]
     },
+    "tech:ai-demand-forecasting-and-inventory-optimization-52be3942-4eab-4892-8a66-595e624303d2": {
+      "level": 8,
+      "explainer": "ai-demand-forecasting-and-inventory-optimization",
+      "explainer_text": {
+        "headline": "Many demand signals feed one forecast, and the forecast decides where stock sits.",
+        "caption": "A more accurate forecast lets safety stock be set more precisely, reducing both stockouts and excess inventory."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "Demand forecasting models take in past sales, promotions, weather and social media sentiment. They find patterns in these signals and predict demand over different time spans and levels of detail. The forecast then sets safety stock, the buffer held against surprises, and can move stock between warehouses and stores.",
+        "The job is to avoid empty shelves while tying up less money in unsold goods. Unlike traditional forecasting, the models weigh many kinds of signals together, which helps when demand swings sharply."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1987-06",
+          "event": "Lapedes and Farber (Los Alamos) present backpropagation neural networks as a nonlinear method for time series prediction, beating linear predictors on a chaotic series. This is the general principle behind neural demand forecasting, not a demand application.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.osti.gov/biblio/5470451",
+            "title": "Nonlinear signal processing using neural networks: Prediction and system modelling"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1996-03",
+          "event": "HNC Software reports that SkuPLAN, its demand forecasting product for retailers, contributed to growth in software license revenue in the first quarter of 1996. HNC's annual report for 1996 says SkuPLAN uses neural-network and statistical methods.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/945093/0000936392-96-000179.txt",
+            "title": "HNC Software Inc. Form 10-Q for the quarter ended March 31, 1996"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The supply chain and logistics industry needs to rethink AI’s role.",
+          "verdict": "renamed",
+          "about": {
+            "title": "AI Augmented Process Decisions",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-569"
+        },
+        {
+          "year": 2024,
+          "statement": "Supply chain and logistics providers are continuing to harness AI-enhanced automation and AI-augmented decision support solutions to stay ahead and capture value right from day one of implementation.",
+          "verdict": null,
+          "about": {
+            "title": "Augmented & Automated Processes",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-665"
+        },
+        {
+          "year": 2025,
+          "statement": "AI-powered automation is revolutionizing supply chains as it enhances precision, efficiency, and decision-making across logistics, procurement, and operational workflows.",
+          "verdict": null,
+          "about": {
+            "title": "Augmented & Automated Processes",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-646"
+        }
+      ]
+    },
     "tech:autonomous-microgrids-d0ecccae-e39e-44dc-87de-95ee1da8fa2b": {
       "level": 6,
       "explainer": "autonomous-microgrids",
@@ -8116,114 +8144,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-123"
-        }
-      ]
-    },
-    "tech:ai-demand-forecasting-and-inventory-optimization-52be3942-4eab-4892-8a66-595e624303d2": {
-      "level": 8,
-      "explainer": "ai-demand-forecasting-and-inventory-optimization",
-      "explainer_text": {
-        "headline": "Many demand signals feed one forecast, and the forecast decides where stock sits.",
-        "caption": "A more accurate forecast lets safety stock be set more precisely, reducing both stockouts and excess inventory."
-      },
-      "description": [
-        "It works in real use.",
-        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
-        "Demand forecasting models take in past sales, promotions, weather and social media sentiment. They find patterns in these signals and predict demand over different time spans and levels of detail. The forecast then sets safety stock, the buffer held against surprises, and can move stock between warehouses and stores.",
-        "The job is to avoid empty shelves while tying up less money in unsold goods. Unlike traditional forecasting, the models weigh many kinds of signals together, which helps when demand swings sharply."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1987-06",
-          "event": "Lapedes and Farber (Los Alamos) present backpropagation neural networks as a nonlinear method for time series prediction, beating linear predictors on a chaotic series. This is the general principle behind neural demand forecasting, not a demand application.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5470451",
-            "title": "Nonlinear signal processing using neural networks: Prediction and system modelling"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1996-11-07",
-          "event": "Fujitsu files a Japanese patent application (JP 8-295499) for a neural-network demand forecasting method that trains several models on POS sales history and picks the best one.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US6032125",
-            "title": "US6032125A - Demand forecasting method, demand forecasting system, and recording medium"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1997",
-          "event": "Thiesing and Vornberger (University of Osnabrück) report back-propagation neural networks forecasting weekly supermarket item demand, using prices, advertising and holidays, and beating two conventional methods.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.sciweavers.org/node/174803",
-            "title": "Forecasting Sales Using Neural Networks"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1997",
-          "event": "The same neural-network sales forecasting system is installed as a prototype at the headquarters of a German supermarket company to support expected-sales estimates.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.sciweavers.org/node/174803",
-            "title": "Forecasting Sales Using Neural Networks"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2008-05-19",
-          "event": "Otto (German mail-order and online retailer) reports it has tested NeuroBayes neural-network sales forecasting for 18 months within its own company, with forecast accuracy up over 30% for catalogue and over 50% for online sales.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.textilwirtschaft.de/fashion-management/otto-will-artikel-absatz-prognosen-revolutionieren-62784",
-            "title": "Otto will Artikel-Absatz-Prognosen revolutionieren"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2019-08-22",
-          "event": "AWS makes Amazon Forecast, an ML time-series forecasting service, generally available.",
-          "confidence": "low",
-          "source": {
-            "url": "https://aws.amazon.com/about-aws/whats-new/2019/08/amazon-forecast-now-generally-available/",
-            "title": "Amazon Forecast now generally available"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "The supply chain and logistics industry needs to rethink AI’s role.",
-          "verdict": "renamed",
-          "about": {
-            "title": "AI Augmented Process Decisions",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-569"
-        },
-        {
-          "year": 2024,
-          "statement": "Supply chain and logistics providers are continuing to harness AI-enhanced automation and AI-augmented decision support solutions to stay ahead and capture value right from day one of implementation.",
-          "verdict": null,
-          "about": {
-            "title": "Augmented & Automated Processes",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-665"
-        },
-        {
-          "year": 2025,
-          "statement": "AI-powered automation is revolutionizing supply chains as it enhances precision, efficiency, and decision-making across logistics, procurement, and operational workflows.",
-          "verdict": null,
-          "about": {
-            "title": "Augmented & Automated Processes",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-646"
         }
       ]
     }
